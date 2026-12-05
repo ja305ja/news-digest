@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T19:43:47+00:00",
+  "last_updated": "2026-12-05T19:15:01+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,6 +29,48 @@
   ],
   "items": [
     {
+      "title": "Bare-knuckle boxer dies after collapsing during fight",
+      "link": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:10:47+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Azim lines up world title fight after dominant win",
+      "link": "https://www.skysports.com/boxing/news/12183/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena",
+      "published": "2026-12-05T08:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Nelson: McKenna should have bullied opponent till it was unbearable",
+      "link": "https://www.skysports.com/boxing/news/12183/13620110/aaron-mckenna-should-have-bullied-title-challenger-jevgenijs-aleksejevs-till-it-was-unbearable-says-johnny-nelson",
+      "published": "2026-12-05T07:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Adam Azim beats Gabriel Valenzuela in IBF junior welterweight eliminator",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1J6RHQ0OEo3TDJDUmVVUEpfZC01WGRsMmVBS0ZveGJjOER1Sm9rWW44VFhuQzk0MVo1aWdFbDJYQ0FwdXE3eXJaYi1pR2QxTm5VRk1HOWIwV0lQQTU4ZTNGREtNQlI4ajRoTUdHVHFiTGFGNGJSSHNpQ0pDSG5qd2FCVHVTazllY1lka29ETWk0dWRY?oc=5",
+      "published": "2026-12-04T22:59:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Charles Martin appears to bite Vladyslav Sirenko in heavyweight fight",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0laTmc1bjFIN2VDbFZhdlBQZ1ZYeVZ3RFAxUmdiSnA4Wm5WT0Vaanh0aWZ2VldJQ2tJWTBXR09xSldBbUhiUHZyWm5JbnlhME90bmhYaU5yQ2hXVXV6dFRaU2dWS1RhaVlCeDVXMVJ5alp0N20tQ2pEQlNSeGg0bnZYTXFKN2NzbmU2d1lB?oc=5",
+      "published": "2026-12-04T22:54:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Biting row in heavyweight bout before McKenna defends title",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T22:18:42+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "McKenna retains middleweight title with ease as Aleksejevs tweaks shoulder",
+      "link": "https://www.skysports.com/boxing/news/12183/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh",
+      "published": "2026-12-04T20:35:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
       "title": "Martin bites Sirenko during spicy heavyweight defeat in Riyadh",
       "link": "https://www.skysports.com/boxing/news/12183/13619963/charles-martin-bites-vladyslav-sirenko-during-defeat-in-heavyweight-clash-at-zuffa-boxing-14-in-riyadh",
       "published": "2026-12-04T16:10:00+00:00",
@@ -41,15 +83,27 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Ireland's McKenna defends IBF middleweight title vs Aleksejevs LIVE!",
+      "title": "Bentley 'not impressed at all' as McKenna wins in Riyadh",
       "link": "https://www.skysports.com/boxing/live-blog/12183/13619950/aaron-mckenna-vs-jevgenijs-aleksejevs-boxing-fight-night-updates-results-stream-and-highlights-from-zuffa-boxing-14",
       "published": "2026-12-04T16:00:00+00:00",
       "source": "Sky Sports"
     },
     {
+      "title": "‘I love to go to war’: David Benavidez primed for cruiserweight unification",
+      "link": "https://www.badlefthook.com/boxing-news/120692/david-benavidez-primed-for-cruiserweight-unification-boxing-news-2026",
+      "published": "2026-12-04T14:11:37+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
       "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JY0hhazItTUllamtpREMtN3B4cHY2ZU1pcUloeTBXU09TZ240dE9PQ1BIR1NTR2F2OXZ4ZUs4MFNfMU51Tm1xblFUeERYenFfd25leVFMLXV0ZVFWT3pSZUdqNG45XzJwTW14M08zal93Y0lhMU9NNGJ3?oc=5",
       "published": "2026-12-04T12:46:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Fury, Joshua to fight for WBA 'super' title: Explaining what it means, why it's valuable",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0h5QXNnMmt1dndXSDRqUEFBOUFHY2dHY1hnSnA4UGdJY2dHdXhDcmxJbnFsVkMzbjhmazZuSHNPS3dvX0w3ZHpLeTI4d1VtUWpWLWpqQ3R1RGhlbzFDSm93WlVMaG5yc2NjYkdXR2NYT25jWGxuekJLNm9zWUVoTGZFMTc4YnRyd2JwMA?oc=5",
+      "published": "2026-12-04T09:21:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -197,34 +251,16 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Bentley targets world champ McKenna: 'I have the better resumé!'",
-      "link": "https://www.skysports.com/boxing/news/12183/13618835/denzel-bentley-targets-middleweight-world-champion-aaron-mckenna-i-have-the-better-resum233-and-carry-more-power",
-      "published": "2026-12-02T06:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Richardson Hitchins vs Julian Rodriguez reportedly headlines February 5th Zuffa show",
       "link": "https://www.badlefthook.com/boxing-news/120654/richardson-hitchins-vs-julian-rodriguez-reportedly-headlines-february-5th-zuffa-show",
       "published": "2026-12-01T23:44:18+00:00",
       "source": "Bad Left Hook"
     },
     {
-      "title": "Dubois and Kabayel could be set for world heavyweight title unification fight",
-      "link": "https://www.skysports.com/boxing/news/12183/13618940/daniel-dubois-vs-agit-kabayel-promoter-frank-warren-looking-to-set-world-heavyweight-title-unification-fight",
-      "published": "2026-12-01T21:57:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "‘I trust the courts will ultimately deliver justice’: Floyd Mayweather responds to RICO lawsuit",
       "link": "https://www.badlefthook.com/boxing-news/120649/floyd-mayweather-responds-to-rico-lawsuit-boxing-news-2026",
       "published": "2026-12-01T21:24:51+00:00",
       "source": "Bad Left Hook"
-    },
-    {
-      "title": "Massey wants Clarke rematch: 'First fight was stopped too soon'",
-      "link": "https://www.skysports.com/boxing/news/12183/13618785/jack-massey-hopes-victory-over-andrew-tabiti-will-lead-to-cheavon-clarke-rematch-first-fight-was-stopped-too-soon",
-      "published": "2026-12-01T17:00:00+00:00",
-      "source": "Sky Sports"
     },
     {
       "title": "‘I’m going to take my greatness’: David Benavidez assures public he’ll face Oleksandr Usyk",
@@ -257,21 +293,9 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Floyd Mayweather accused of ordering attack, faces racketeering lawsuit",
-      "link": "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026",
-      "published": "2026-11-30T20:14:14+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "More mental health support needed, says Hatton's son",
       "link": "https://www.bbc.co.uk/news/articles/c6regx5wyzq4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T16:32:58+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Garner's title defence against Dickens postponed",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3vgn1lvw13o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T15:54:03+00:00",
       "source": "BBC Sport"
     },
     {
@@ -279,6 +303,12 @@
       "link": "https://www.skysports.com/boxing/news/12183/13617907/aaron-mckenna-vs-jevgenijs-aleksejevs-fight-time-venue-undercard-and-how-to-watch-or-stream-live-on-sky-sports",
       "published": "2026-11-30T06:00:00+00:00",
       "source": "Sky Sports"
+    },
+    {
+      "title": "Four fights in 14 days: Australian boxing prepares for a blockbuster December",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlhqZ09rRkJnU0RoOVIxY1ZzeDRKd0YtcEJQS1FXclBXTkttTWhCd2FhaDFGWmU1X25yZXRXMjNUNF9ueVA3T2NwbVFOTDRldk5WUjZMUDBYYzE2T0MwNzIwMXhyd2h3YXFPVi0wMVhIa1pvTTZlVHBmM3o5SWlNZmxXNU5PdUlHTzhPQTZQSnNPYXc4b0FN?oc=5",
+      "published": "2026-11-29T23:42:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Gallagher targets world title after defeating Todd",
@@ -311,12 +341,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Fury cleared to fight Joshua after wife retracts schizophrenia claim",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c539gd2x2ye1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T12:13:15+00:00",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Tyson Fury 'cleared' to fight Anthony Joshua after schizophrenia worry",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb21iYVNSTkZFcnJmUlk5UnV2ejk3N0tMbm1CYTQySGRjMFQ0WnRFYVFqVWpQVnFBZDIwU3o1a09fd0tLOVJ5Vk84TlBmZ1BlaW4wdnEyd3JrWWJVdnNPN1lWU2xLcHdvaVp1bklOVjI4SzN5dUFKRUJPZGJpV19LYlAyZlpSQVhfT1dobkVFUFM?oc=5",
       "published": "2026-11-27T11:56:00+00:00",
@@ -347,12 +371,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Daniel Dubois to defend WBO heavyweight title vs. Joseph Parker Jan. 30",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWEzWFpJUWQwZkNza1JGN3c4NmwycEtMTzNCN1BIOTB5WDBmZ3Q5aFZna0RSSnI5TVptV2lobTJqaWliNXJjcXRVZEVvZ3d3Y094WVk4YUxWeEpnX2ZldTIyU3V0S2lTU004b2lzdWJackp4V0c5WlZaMTJBVnhlTHVJVFpRV3FRTkVTd0dIT0VYX2ZwUndVYVplM0U4UlV3eXhLdTJjOXN1eW8?oc=5",
-      "published": "2026-11-25T21:01:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Dubois to defend title against Parker in Manchester",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cmde1zjykky6o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-25T20:37:40+00:00",
@@ -374,24 +392,6 @@
       "title": "Six title fights to watch: Kabayel, Cruz lead busy weekend of boxing",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaXM5Zm9FN3h4ZWNsX2FIQm9pWWRRTGIta2lZT3lOUlBWR3JxMTU3bGN2c05FSS1udFloS3dzU1AtbnBLdzRuRHJVbFVMcHY0SjhlRVd3TU9aN0h5bXJHeURwUGZFdG1kdjRicno2NDNsaGxEYkc0XzJDVkU1TzJBNVV3c0FIVzlub1kzLXFRZmo?oc=5",
       "published": "2026-11-25T08:00:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Tyson Fury vs. Anthony Joshua start time approved by Cardiff Council",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMkdOaDFTdDdSLU5sNGh2MDFpMnBxUHNZRWMzaUpBVG9JdDRHekJMcDl5UWE5RzNhU1FMTFc2aTBTWDJLOEJPdlg2OXk5MG1pczJHMFBoUFZSdzF0WWc2WFdYN1BQMUc0Zks5S3dCMnE2TGstVm9Lbk5xX3Z1S1VsVHE3MGxEN0RIWWd4RWx4b1drOEVzenc?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Chantelle Cameron signs multi-fight extension with Jake Paul's MVP",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjBUcjE5cldlakxSWllqTzJnSE9SR1ZCN2l4TVpfd05ZSEdpcW5qQTlETUJrOTF4eTlWNjJpOEo0NUg1U2lfd3dSUWNmOEpUSUNvWUg2LXplU0xSZWZUdTZXQmhYZDllcldsV055eFh2OTYxQW5CY2J0eGNqYnhPOTUyVHRMUQ?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Bakole steps in to fight Wilder on Fury vs. Joshua undercard",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUNIQ0R5WFMxTkcyS1BzeXh6SF9JVkhKTXh6UHlMZEpZbUxOaGFIbk9Jc2hiQkFxTHhnV2xOVTZZdWxRZGRXYk9kbFBCQUNlS2NaSTRjLVJMUzlTd0lybTZmYUhUaTJ0TnlYSWY1eTBqQW81cVV4NC1GeGNkVDNWVTIycDdYVjVjR0JIX1hWUkZiU3I5MkxtZUs2cEY0OEtQalBqNQ?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
