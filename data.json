@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T01:30:31+00:00",
+  "last_updated": "2026-12-11T04:24:34+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,16 +29,190 @@
   ],
   "items": [
     {
+      "title": "5 Live Boxing with Steve Bunce",
+      "link": "https://www.bbc.co.uk/sounds/play/p0psmzp1?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T01:02:00+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Fury and Joshua carry scars, grief and faded glory into their moment of truth",
+      "link": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing",
+      "published": "2026-12-11T00:00:42+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Could Fury-AJ superfight signal new era for boxing?",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:00:15+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Khelif considered quitting boxing after Olympic gender row",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T22:30:49+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Trump signs Ali Boxing Act, sets minimum earnings, benefits",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlGUnNnTjk3UXl5WTFlRmxNaVFHQ3hyT0FrZkliTkFLVnR5WThEVnR5SklEbjluX3Z5Mk5YanpkajhFOVBGTlFsOUV0UjBDNmtEVlBBTkhMVlhUazUtMTJQckx3X2hTVm42U0k5TjJhb1g1UHFiSzhLN2tWN1Z3cXFJYlpKaVI2VlpvaDZ3a00wYnRTZGFoZTItb0dmejF0S2c?oc=5",
+      "published": "2026-12-10T22:02:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
+      "link": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
+      "published": "2026-12-10T21:38:40+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Croft twins win again on eve of AJ-Fury bout",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cqly4edndndko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T21:34:36+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T19:00:21+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Joshua fights Fury to keep memory of late friends alive after ‘traumatic’ crash",
+      "link": "https://www.theguardian.com/sport/2026/dec/10/joshua-fights-fury-to-keep-memory-of-late-friends-alive-after-traumatic-crash",
+      "published": "2026-12-10T18:55:53+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "PUMPED UP Fury tries to antagonise AJ at final face-off!",
+      "link": "https://www.skysports.com/watch/video/13622471/pumped-up-tyson-fury-tries-to-antagonise-aj-at-final-face-off",
+      "published": "2026-12-10T18:18:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Fury vs. Joshua weigh-in: 'Gypsy King' refuses handshake, heavier on the scales",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDRUT2MxOEF2NF9mbTlYemx4TWhIdEJia1diTlVuRGtxSzhxUEFQMmlBOWc1YVA0Z294aWYtSGkzN0xYUWV5b3NMYmMwVEVqMklZSEx3UVlNZzdSakVkNW95Nm1UY2RTdXJiak1HQzV5OEZsSW44M1JmMDdlaHo3QzM4enRvYmhSQlE?oc=5",
+      "published": "2026-12-10T18:17:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Fury outweighs AJ and snubs handshake",
+      "link": "https://www.skysports.com/boxing/news/12183/13622437/tyson-fury-outweighs-anthony-joshua-by-18lbs-ahead-of-heavyweight-grudge-match",
+      "published": "2026-12-10T18:17:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Tomoki Kameda vs Mirco Cuello in the works for vacant WBA featherweight belt",
+      "link": "https://www.badlefthook.com/boxing-news/120925/tomoki-kameda-vs-mirco-cuello-in-the-works-for-vacant-wba-featherweight-belt",
+      "published": "2026-12-10T18:04:51+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua Predictions: Who wins the biggest fight of 2026?",
+      "link": "https://www.badlefthook.com/boxing-predictions/120916/tyson-fury-vs-anthony-joshua-predictions-who-wins-biggest-fight-boxing-news-2026",
+      "published": "2026-12-10T16:07:32+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "'I've seen the outcome, it's going to be devastating' - AJ bullish ahead of Fury showdown",
+      "link": "https://www.skysports.com/boxing/live-blog/12183/13621863/fury-vs-joshua-weigh-in-live-updates-ahead-of-all-british-heavyweight-clash-at-principality-stadium-in-cardiff",
+      "published": "2026-12-10T16:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Fury v Joshua - heavyweight title fight predictions",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T15:41:39+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Boxing Mailbag: Krusty vs Ronald McDonald, Boxing on Netflix, and more!",
+      "link": "https://www.badlefthook.com/boxing-commentary-opinion/120903/boxing-mailbag-krusty-vs-ronald-mcdonald-boxing-on-netflix-and-more",
+      "published": "2026-12-10T14:41:27+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Hearn speaks on beef with UFC boss White",
+      "link": "https://www.bbc.co.uk/sport/boxing/videos/cmy86wq62pe1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T13:48:02+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "World champion claims he is mandatory opponent for Fury vs AJ winner",
+      "link": "https://www.skysports.com/boxing/live-blog/12183/13596038/fury-vs-joshua-latest-news-live-updates-predictions-and-video-ahead-of-december-heavyweight-fight-in-cardiff",
+      "published": "2026-12-10T13:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Boxing experts, celebrities make predictions for Tyson Fury vs. Anthony Joshua",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VPQ2FmMVc4R1N0S0hLUmtsYnNacUlQUkwxWmVTUXBvNWU4bWNqMkw3Y1VUampzWU9jeEJYV0pLWTR5RDh6YXpLVHVHZW1mSFNUV1g4azhOX2tnVW82XzdDNUk5UjJxU0dmZXdCdkZ1MnVvNmoxWTIwcllyUzdCQ0l0X05KanVTakE?oc=5",
+      "published": "2026-12-10T12:45:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Haye: Both Fury and Joshua looked terrible in last fights",
+      "link": "https://www.skysports.com/boxing/news/12183/13622279/fury-vs-joshua-british-heavyweight-legend-david-haye-says-tyson-fury-and-anthony-joshua-looked-terrible-in-last-fight",
+      "published": "2026-12-10T11:27:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Tyson Fury v Anthony Joshua: what’s at stake and how to watch the fight",
+      "link": "https://www.theguardian.com/sport/2026/dec/10/tyson-fury-anthony-joshua-explainer-boxing-how-to-watch-start-time",
+      "published": "2026-12-10T10:19:57+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Tyson Fury vs. Anthony Joshua: Which world title is on the line?",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0h5QXNnMmt1dndXSDRqUEFBOUFHY2dHY1hnSnA4UGdJY2dHdXhDcmxJbnFsVkMzbjhmazZuSHNPS3dvX0w3ZHpLeTI4d1VtUWpWLWpqQ3R1RGhlbzFDSm93WlVMaG5yc2NjYkdXR2NYT25jWGxuekJLNm9zWUVoTGZFMTc4YnRyd2JwMA?oc=5",
+      "published": "2026-12-10T08:23:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, purse split",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmJCXzgwR09KU0lTdHNlODl4Q0tMWTh0OWRWcjRpZU8wZVd6MWNyV0c4dXdLcHA3NWRJY0ZUX0lwel9CaTAwVDJuTmFJRzBQZk9UblprQmd4MGduWnN4bDBFMlZtVjlrNzZKVDUyZ3JWQ2R3dk9TNGpqSWlFVDNRLW42dC1od2VzSnEzUkZuOUZ6bmVOcFpIUDNsMUpPSk9JVWlnNw?oc=5",
+      "published": "2026-12-10T07:50:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Fury camp dismiss Hearn's sparring claims",
+      "link": "https://www.skysports.com/boxing/news/12183/13622139/tyson-fury-camp-dismiss-sparring-claims-made-by-anthony-joshuas-promoter-eddie-hearn-i-didnt-see-anything-like-that",
+      "published": "2026-12-10T06:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Ryan Garcia vs Teofimo Lopez official for February 6th, WBA status unknown",
+      "link": "https://www.badlefthook.com/boxing-news/120899/ryan-garcia-vs-teofimo-lopez-official-for-february-6th-wba-status-unknown",
+      "published": "2026-12-10T04:29:45+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Cordina - the hometown hero backed by Joshua",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c84gn5xrpey6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T04:16:42+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "‘The buildup has been terrible’: Eddie Hearn and Dana White collide on Piers Morgan",
+      "link": "https://www.badlefthook.com/boxing-news/120891/eddie-hearn-and-dana-white-collide-on-piers-morgan-boxing-news-2026",
+      "published": "2026-12-10T01:45:12+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "5 Live Boxing with Steve Bunce",
+      "link": "https://www.bbc.co.uk/sounds/play/p0psdyf9?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:17:00+00:00",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Sergio Martinez and Iran Barkley lead Hall of Fame Class of 2027",
       "link": "https://www.badlefthook.com/boxing-news/120888/sergio-martinez-and-iran-barkley-lead-hall-of-fame-class-of-2027",
       "published": "2026-12-10T00:01:36+00:00",
       "source": "Bad Left Hook"
     },
     {
-      "title": "'You cannot handle the heat' - Hearn & White clash",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T23:00:53+00:00",
-      "source": "BBC Sport"
+      "title": "Ryan Garcia, Teofimo Lopez to meet in showdown of welterweight champions Feb. 6",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFhabERGdEw4WGstNWxtdEx4QTBsdkJGbDlfc3dLTkdLamJjR0FwMEFxRUE0ejduc0Y5enFUSENPVWpzcHpxOGJ5ZHVjZUtERVkxZmZkR0kwRVB1aWFRazVvNmRGNG1HbzFfcWxKcktIaDRJREFFVThrWWtyTGR5cUEtRlJONXV6OEo3Rk51eGdldUtuc0V1X21wTUxyS0tW?oc=5",
+      "published": "2026-12-09T23:16:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Naoya Inoue vs Bruce Carrington eyed for March 9th at Tokyo Dome",
@@ -101,6 +275,12 @@
       "source": "Sky Sports"
     },
     {
+      "title": "Tyson Fury vs. Anthony Joshua ring-walk 'advantage' decided by coin toss",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmkzM3cxY0hGM0RuRjA2Sy05VG9fRXVvUC1KdC1vekxhc0k4NENta2R5LXNkaGFodE44d2hkUlBSN2pKLVk5QnpXeWJ0T3FmaThhelNvR0JDd3BMTXp5cjN1NUh0V2tpU0hOUDlVeF9hb2EzTjA2N0hOU2lNTGZqY29ZQjN5ZzV0Z1N0ckp2dlZRUXdFTV9F?oc=5",
+      "published": "2026-12-09T16:19:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Tyson Fury vs Anthony Joshua: Final Press Conference",
       "link": "https://www.badlefthook.com/boxing-news/120874/tyson-fury-vs-anthony-joshua-final-press-conference-boxing-news-2026",
       "published": "2026-12-09T15:30:09+00:00",
@@ -113,13 +293,7 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "Shakur Stevenson signs with Matchroom in co-promotional deal",
-      "link": "https://www.badlefthook.com/boxing-news/120865/shakur-stevenson-signs-with-matchroom-boxing-news-2026",
-      "published": "2026-12-09T14:16:31+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "What was said? The key lines from Fury and Joshua fiery war of words",
+      "title": "What was said? The key lines from Fury and Joshua's verbal sparring",
       "link": "https://www.skysports.com/boxing/live-blog/12183/13621857/tyson-fury-vs-anthony-joshua-press-conference-live-updates-ahead-of-all-british-heavyweight-clash-at-principality-stadium-in-cardiff",
       "published": "2026-12-09T14:00:00+00:00",
       "source": "Sky Sports"
@@ -137,6 +311,12 @@
       "source": "The Guardian"
     },
     {
+      "title": "Anthony Joshua: Outburst after Oleksandr Usyk loss 'wasn't right'",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEl3Rkg2M3JPTlBqX2x1aDZZc1pUc3I1NGtXcWZUUnVuSkZQbm9OcUNMMW9feTFUTjVwZXpiQ3AyVXdKTDVkUDN5YlNEMGo1dW5iYThLNUg1QmhKQzhQXzFwWDczaVRLSzFLcWdPLVMwMEcxZUxMSXJPaldzQ0ZvdzA4R0Rnd0Q0Y3c?oc=5",
+      "published": "2026-12-09T11:44:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Vanhouter aims for heavyweight greatness: 'I'll back up what I say'",
       "link": "https://www.skysports.com/boxing/news/12183/13621854/damazion-vanhouter-us-prospect-aiming-for-heavyweight-greatness-im-backing-up-what-im-saying",
       "published": "2026-12-09T10:52:00+00:00",
@@ -149,28 +329,10 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmJCXzgwR09KU0lTdHNlODl4Q0tMWTh0OWRWcjRpZU8wZVd6MWNyV0c4dXdLcHA3NWRJY0ZUX0lwel9CaTAwVDJuTmFJRzBQZk9UblprQmd4MGduWnN4bDBFMlZtVjlrNzZKVDUyZ3JWQ2R3dk9TNGpqSWlFVDNRLW42dC1od2VzSnEzUkZuOUZ6bmVOcFpIUDNsMUpPSk9JVWlnNw?oc=5",
-      "published": "2026-12-09T07:07:00+00:00",
+      "title": "'Very annoying' - Fury is the king of mind games, can Joshua survive his antics?",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3BHRXJTX2tuNFBpVVhIbElCSHNGSFNBSmtObkhFdTRvSGlxTEtFenpYRy1xcHZ6bkptZ2NuOW5Rb0s0WmpJTlh6R2tjaGs0S2FEUWVWc1B4TjNCNFdrVXR1VG1SRjQ3TEpTSnZ2YUtOa0hmOTBJU0h0ZklsV3duUjZPTmNhRE9HbnpabXdTSU9sWUlr?oc=5",
+      "published": "2026-12-09T07:20:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Blind fan may miss Fury v Joshua over commentary concerns",
-      "link": "https://www.bbc.co.uk/news/articles/c6n0lpqvvzppo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T06:54:25+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Victory over AJ could set Fury up for Dubois after early 2027 tune-up",
-      "link": "https://www.skysports.com/boxing/news/12183/13621727/tyson-fury-could-have-three-more-fights-in-his-career-with-early-2027-tune-up-leading-to-daniel-dubois-unification",
-      "published": "2026-12-09T06:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "‘People have to respect me’: Martin Bakole says he will come prepared for Deontay Wilder fight",
-      "link": "https://www.badlefthook.com/boxing-news/120860/martin-bakole-says-he-will-come-prepared-for-deontay-wilder-fight-boxing-news-2026",
-      "published": "2026-12-08T22:17:49+00:00",
-      "source": "Bad Left Hook"
     },
     {
       "title": "Shakur Stevenson signs with Matchroom Boxing weeks after release from Zuffa",
@@ -191,40 +353,16 @@
       "source": "The Guardian"
     },
     {
-      "title": "Risk of contracting flu a worry for Fury and Joshua",
-      "link": "https://www.skysports.com/boxing/news/12183/13621538/fury-vs-joshua-high-risk-of-illness-a-concern-for-both-tyson-fury-and-anthony-joshua-amid-record-flu-diagnoses-in-uk",
-      "published": "2026-12-08T13:28:00+00:00",
-      "source": "Sky Sports"
+      "title": "Thibeault defense among title bouts added to Paul-Doumbe Christmas Eve card",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1lDNGxGZ3VVcVJqalM0blgycUdyZ0dUd09fcjJIZjBheUVJb0FkeDZFdEc4YWk5UXJGYk1NdnlndFEzVXVKMUEwbnVsalhhVURJWFp6dU9sWnFSWHVxY2h2U0Q3ZkxhZzhLUlFucmdDdVBOaHg2cFFtSmczRnItaWlQdzQxVGVha0phM0gwZTNYNS13bWdrekpVc0t1eGlYUVItMkxBV0Y?oc=5",
+      "published": "2026-12-08T14:50:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
-      "title": "‘We want to give them a real treat’: Tyson Fury looks forward to weekend fight with Anthony Joshua",
-      "link": "https://www.badlefthook.com/boxing-news/120857/tyson-fury-looks-forward-to-weekend-fight-with-anthony-joshua-boxing-news-2026",
-      "published": "2026-12-08T13:08:11+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Could AJ's 'unhealed' mark on his face have impact on blockbuster Fury bout?",
-      "link": "https://www.skysports.com/watch/video/13621513/could-anthony-joshuas-unhealed-mark-on-his-face-have-an-impact-on-blockbuster-bout-against-tyson-fury",
-      "published": "2026-12-08T12:15:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Wilder: I could fight Fury vs Joshua winner",
-      "link": "https://www.skysports.com/boxing/news/12183/13621505/fury-vs-joshua-deontay-wilder-eyes-up-heavyweight-clash-against-winner-of-tyson-fury-vs-anthony-joshua",
-      "published": "2026-12-08T11:50:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Fury wary of flu but predicts 'early night' against Joshua",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T10:52:05+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Fury plans to 'dismantle' AJ and fight again early in 2027",
-      "link": "https://www.skysports.com/boxing/news/12183/13621429/tyson-fury-aims-to-dismantle-anthony-joshua-on-friday-and-then-plans-to-fight-again-early-in-2027",
-      "published": "2026-12-08T08:38:00+00:00",
-      "source": "Sky Sports"
+      "title": "Why does a boxer's punch resistance fail? Fury, Joshua aim to avoid curse",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFV1WWpmTUNYa0pYQ204VklFUVFKdEhxMmh5NXlQNDZJdUd5Nzk4LWR3U2s1U3FUN0lxS1VLZGZXUVk3UEtxMWszVDFUZWVhSm43eXZrOWg2b2FXNENCUUtiRDNydHFYMjUzXy1Ta3pIemlNV292MVc2VTlqZGhBcUVBNWw1NlJzYVdLNEtMbFRHczZK?oc=5",
+      "published": "2026-12-08T12:38:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "'Fury's biggest fight was overcoming his demons' - Warren",
@@ -233,22 +371,10 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Joshua's facial injury explained",
-      "link": "https://www.skysports.com/boxing/live-blog/12183/13596038/fury-vs-joshua-latest-news-live-updates-predictions-and-video-ahead-of-december-heavyweight-fight-in-cardiff",
-      "published": "2026-12-08T08:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Tyson Fury: Anthony Joshua wouldn't be in my top five wins, I'll 'dismantle' him",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHVsT1VxblhRTWtGdUV1ZjNUQWVDVzd5cUFxbkQ5d0NyRXc2R200SVp2RzdrNTVRNWtHcGFvLWlxWUN0dnlyUkFCdDQ0SFYwQ1YtdjBxVGw0QVp4RlZzVEN6NDR1WGl0NjBnaXJ6N1BUMUFxcVVVTTRtSGNvRlNqTVRvSXJCTW5KOWc?oc=5",
       "published": "2026-12-08T07:09:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Years of internet beef, now it's about to get real - Joshua",
-      "link": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T07:05:19+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
@@ -257,52 +383,16 @@
       "source": "The Guardian"
     },
     {
-      "title": "5 Live Boxing with Steve Bunce",
-      "link": "https://www.bbc.co.uk/sounds/play/p0ps0pm7?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T07:00:00+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Joshua: Do I look ready to retire? I don't think so!",
-      "link": "https://www.skysports.com/boxing/news/12183/13621372/anthony-joshua-do-i-look-ready-to-retire-i-dont-think-so-no-belt-like-the-peoples-championship-belt",
-      "published": "2026-12-08T07:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "You’ve got to get *a* bag, guys",
-      "link": "https://www.badlefthook.com/boxing-commentary-opinion/120854/youve-got-to-get-a-bag-guys",
-      "published": "2026-12-07T18:52:44+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "‘Just give me the belts’: Vergil Ortiz says he’s ready to take next step in his career",
-      "link": "https://www.badlefthook.com/boxing-news/120846/vergil-ortiz-says-hes-ready-to-take-next-step-in-his-career-boxing-news-2026",
-      "published": "2026-12-07T15:45:13+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "‘What I&#8217;m fighting for goes beyond a belt’: Chantelle Cameron vacates WBC title ahead of Mikaela Mayer rematch",
-      "link": "https://www.badlefthook.com/boxing-news/120844/chantelle-cameron-vacates-wbc-title-ahead-of-mikaela-mayer-rematch-boxing-news-2026",
-      "published": "2026-12-07T14:18:25+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Chantelle Cameron to vacate title to fight Mikaela Mayer in three-minute rounds",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWtESHNCRW9WN3NEU09DMkVRTXM0NDYweDdrR0dObmN4V1R5bTJMMjVfc0FaVmpxakQtZ2FqRHRxMEhpbFBrNUg0VnpXWHprWDhVdHMxUkpYOHIxZHZrc1ZrUmdtbHBCQjF3YnE3d1BHUEtzUXVuWGozTElscWlaMllOOFI5N2k1UDZz?oc=5",
-      "published": "2026-12-07T12:53:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Fury vs Joshua: When are ringwalks? Who else is fighting? When does it start?",
       "link": "https://www.skysports.com/boxing/news/12183/13621125/fury-vs-joshua-what-time-are-the-ring-walks-full-undercard-and-fight-night-start-time-ahead-of-all-british-cardiff-showpiece",
       "published": "2026-12-07T10:44:00+00:00",
       "source": "Sky Sports"
     },
     {
-      "title": "A punch machine, overnight trains & an unconventional fight week",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T08:07:12+00:00",
-      "source": "BBC Sport"
+      "title": "Fury vs AJ big fight predictions",
+      "link": "https://www.skysports.com/boxing/news/12183/13620701/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-megafight-in-cardiff",
+      "published": "2026-12-07T06:00:00+00:00",
+      "source": "Sky Sports"
     },
     {
       "title": "What really happened when Fury and Joshua sparred at a Finchley gym?",
@@ -317,64 +407,10 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Brave Tszyu channels Kostya in epic triumph on US debut",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUJ5SnNnaS1Cc3Vsb1lRVnVZb1VWd2Y5c1hENjZidXZFQmFvRjNsR3d3NFNyVmxXemIwQkk5blE1aENMZ1BCdU9kY0t5eDAydFBZQlBHT0Uxc283bGdqS2IxYTFLWkZvS2hJZjB6aGVmZGJXSXpQSDNwTnpkYlZ3aFF0QWtqZWZ0YXZPZFNyQVdCbjZnaVQ2cDZqc3BtRzJ6dUs4Nlk2VQ?oc=5",
-      "published": "2026-12-06T06:27:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "‘I know he’s watching’: David Benavidez calls out Opetaia after routing Cieślak to unify belts",
       "link": "https://www.theguardian.com/sport/2026/dec/06/david-benavidez-michal-cieslak-cruiserweight-jai-opetaia",
       "published": "2026-12-06T05:46:22+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "David Benavidez adds third belt in dominant win, puts Jai Opetaia on notice",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1Y3WkMwQjZ3aUx4MVJHTDk3QnhiUW9nQmpBLXBMcG5WSHRQTkpnSU85b094b3VqUGxyOTFMamszaGJyTFl1VkRRWWE1NWFtVm9YN3Y2eklZcXQta2gxWmFuVXlfRU12MzNRQ19UN2xqRHQ1Z3UwUGpKVzc3QUhQSHFUZHQ5aDJ5bzA0TUNWQ3djMWRVWk9Qc0tHUTRYMkMtaUd2R2FicDExSHY3ZHBCaA?oc=5",
-      "published": "2026-12-06T05:41:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Roman Kopylov shrugs off short notice to cruise past Israel Adesanya",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm9tSVdzRmIwbzNfMXRBMnN4RHhWNDV5dFFWYU56YlhuQnE2UmN6bHZRMnNtTHNwZGFpTGpudElqZ1NCNzYxZW1lZGlNN2U0dVNPQ2dHNDM4cDRpTDBPRUJWNS1wN3hfMVhRMmZoNWJ3QUk2elJ2enc3ejE5Sk5Zekl5ODdNVlFwRGJCVTJ1U09uQzB3N0E?oc=5",
-      "published": "2026-12-05T22:47:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout, organisers confirm",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEMxYmtRc0MxNHJ1WUp6b0FqREZvOEIzY1VsZnFSTlJTTnd0eW9JMVpWYUVoMElkRE1ZUC16X1pGeF9MbllVYXVBM3dQUFloQjJqS1BDMkNDWV9Od0pjRWJCY3ZLRDZIajQwd0RiSW1abE9pMjJVRFNwZ2VkUWk2MW93SHRxSXc1QkZyYmZDb0NHdk5Rektmd0NR?oc=5",
-      "published": "2026-12-05T13:10:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Adam Azim beats Gabriel Valenzuela in IBF junior welterweight eliminator",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1J6RHQ0OEo3TDJDUmVVUEpfZC01WGRsMmVBS0ZveGJjOER1Sm9rWW44VFhuQzk0MVo1aWdFbDJYQ0FwdXE3eXJaYi1pR2QxTm5VRk1HOWIwV0lQQTU4ZTNGREtNQlI4ajRoTUdHVHFiTGFGNGJSSHNpQ0pDSG5qd2FCVHVTazllY1lka29ETWk0dWRY?oc=5",
-      "published": "2026-12-04T22:59:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Charles Martin appears to bite Vladyslav Sirenko in heavyweight fight",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0laTmc1bjFIN2VDbFZhdlBQZ1ZYeVZ3RFAxUmdiSnA4Wm5WT0Vaanh0aWZ2VldJQ2tJWTBXR09xSldBbUhiUHZyWm5JbnlhME90bmhYaU5yQ2hXVXV6dFRaU2dWS1RhaVlCeDVXMVJ5alp0N20tQ2pEQlNSeGg0bnZYTXFKN2NzbmU2d1lB?oc=5",
-      "published": "2026-12-04T22:54:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "1Xtra Salutes...",
-      "link": "https://www.bbc.co.uk/sounds/play/m00356dx?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JY0hhazItTUllamtpREMtN3B4cHY2ZU1pcUloeTBXU09TZ240dE9PQ1BIR1NTR2F2OXZ4ZUs4MFNfMU51Tm1xblFUeERYenFfd25leVFMLXV0ZVFWT3pSZUdqNG45XzJwTW14M08zal93Y0lhMU9NNGJ3?oc=5",
-      "published": "2026-12-04T12:46:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Fury, Joshua to fight for WBA 'super' title: Explaining what it means, why it's valuable",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0h5QXNnMmt1dndXSDRqUEFBOUFHY2dHY1hnSnA4UGdJY2dHdXhDcmxJbnFsVkMzbjhmazZuSHNPS3dvX0w3ZHpLeTI4d1VtUWpWLWpqQ3R1RGhlbzFDSm93WlVMaG5yc2NjYkdXR2NYT25jWGxuekJLNm9zWUVoTGZFMTc4YnRyd2JwMA?oc=5",
-      "published": "2026-12-04T09:21:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "Sports quiz of the week: big fights, big screens and a big Hollywood star",
@@ -395,12 +431,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Why David Benavidez fights like his life depends on it",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHlTdGJSOUZsdklEMExoaDZkeC1zWXZ5T1E0dC1LcmI5eTlNUUROSjY3bFlxdHFjN0xHYThGbTNLOEZ0RXRlNTBJQ3hYNTA5TXowekJlZ1hmeVdwNHB2UDlEUmVyeTJpWks1ak9QLUEzWmtrUmdBSGgwLTFoLTlLVENQcnJqVFN4X3hBTGd5SQ?oc=5",
-      "published": "2026-12-03T15:47:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
       "link": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
       "published": "2026-12-03T02:57:29+00:00",
@@ -417,36 +447,6 @@
       "link": "https://www.theguardian.com/sport/2026/nov/27/tyson-fury-cleared-fight-anthony-joshua-mental-health-concerns-allayed-boxing",
       "published": "2026-11-27T14:38:40+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "Sports quiz of the week: champions, finals, goals, arguments and animals",
-      "link": "https://www.theguardian.com/sport/2026/nov/27/sports-quiz-week-football-chess-tennis-rugby-boxing-cricket-snooker",
-      "published": "2026-11-27T08:00:58+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "How Fury and Joshua changed British boxing forever",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cr62pg3n3p8vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T06:51:53+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Tyson Fury v Anthony Joshua: Paris Fury retracts claim her husband was diagnosed with schizophrenia",
-      "link": "https://www.theguardian.com/sport/2026/nov/27/tyson-fury-v-anthony-joshua-paris-fury-retracts-claim-her-husband-was-diagnosed-with-schizophrenia",
-      "published": "2026-11-27T00:17:07+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom",
-      "link": "https://www.theguardian.com/film/2026/nov/25/jane-alexander-interview",
-      "published": "2026-11-25T12:00:56+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Watch: Rivals - Fury v Joshua on BBC iPlayer",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0034cyd?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-10T06:00:00+00:00",
-      "source": "BBC Sport"
     }
   ]
 }
