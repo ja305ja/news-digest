@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T08:40:04+00:00",
+  "last_updated": "2026-12-16T05:01:44+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -28,6 +28,72 @@
     }
   ],
   "items": [
+    {
+      "title": "Imane Khelif wins first professional bout two years after Olympic gender eligibility row",
+      "link": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
+      "published": "2026-12-16T01:16:08+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Imane Khelif wins pro boxing debut 2 years after Olympic sex eligibility dispute",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXVVYjFWTW03a0huTUlXWl9OeDB3WDBoXzlnWXk3dVl3R1FCeTRpaG12VlI0eTNjMlZIcUhBM25WTGpHemVwOWxSdmdJOUdIX21JQWUzNU15cHRwYm9NNlVDUl9JUV9DZWRKRGRaMUJzWnlyNFFsZHRPUWg3LV9sWGlNZXhjQUU4b2dQX19uenBvSDROaTAzR0E0SkpMb3Z0RjlFYnBHMHpaUEE?oc=5",
+      "published": "2026-12-15T23:54:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "AJ visits children in hospital and shows them new world title",
+      "link": "https://www.skysports.com/watch/video/13624232/anthony-joshua-visits-children-to-spread-christmas-cheer-at-watford-general-hospital",
+      "published": "2026-12-15T21:20:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
+      "link": "https://www.skysports.com/boxing/news/12183/13624111/skye-nicolson-extends-deal-with-jake-pauls-most-valuable-promotions-as-she-looks-to-chase-undisputed-championship-glory",
+      "published": "2026-12-15T19:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Gassiev to push for shot at AJ's title: 'I can knock any guy out!'",
+      "link": "https://www.skysports.com/boxing/news/12183/13624175/fury-vs-joshua-murat-gassiev-to-push-for-his-shot-at-anthony-joshuas-wba-world-title-i-can-knock-any-guy-out",
+      "published": "2026-12-15T17:56:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Tyson Fury vs. Anthony Joshua draws far fewer Netflix viewers than AJ-Jake Paul",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWk9hSVpRN081Y21jTmE0aDBsOTRBLWpsQktBV1h3dGRHLVBuMlpLcnNnMU4yOWZZVVowRFY5SWtJeHFtVTlUSFRCdDNRV200ZVJYS0NGSUZvUUZBWFl6bGZyMEVMM2FvUFpWMVdRekVPUnUxY2IwVkFzUG05ZV8xdzI4X2duZHpBTTk2SFpocGJXWVBfY0tRVGRpRmI4QURRX1k0?oc=5",
+      "published": "2026-12-15T14:36:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
+      "link": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
+      "published": "2026-12-15T13:46:27+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Fury-Joshua TV audience smaller than Paul-Joshua",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T13:19:41+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
+      "link": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
+      "published": "2026-12-15T12:58:29+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Paul says Tommy Fury is running from a rematch",
+      "link": "https://www.skysports.com/boxing/news/12183/13622649/jake-paul-says-tommy-fury-has-been-running-from-a-rematch-as-american-open-to-floyd-mayweather-meeting",
+      "published": "2026-12-15T09:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Cacace one of the best we've had - McCullough",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T08:08:00+00:00",
+      "source": "BBC Sport"
+    },
     {
       "title": "Warren: Dubois would take Joshua rematch 'in a heartbeat'",
       "link": "https://www.skysports.com/boxing/news/12183/13623952/daniel-dubois-would-take-anthony-joshua-rematch-in-a-heartbeat-promoter-frank-warren-says-after-tyson-fury-defeat",
@@ -105,12 +171,6 @@
       "link": "https://www.skysports.com/boxing/news/12183/13623646/moses-itauma-returns-against-arslanbek-makhmudov-at-the-o2-on-february-6-in-first-fight-since-losing-his-unbeaten-record",
       "published": "2026-12-14T10:00:00+00:00",
       "source": "Sky Sports"
-    },
-    {
-      "title": "Moses Itauma return to ring confirmed with Arslanbek Makhmudov fight in February",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXZaV09weEJOWnlvTW1aUmtaeGhFd0Q0aU1fSHpXOUltMkdhUnZ5ZkgyUGFaaWRmZi1lajVfS01TX2dmQ3NxbHpycWdaWTBxTDVxaEhUenQzUS1rMjZhUTJwY2xyZnA4NVFCeW5tcnRrazRDRjJCamdsSjZsVEdnUC1lbFlQeElJNkNPUkpYWURveG1IaEJmZmhZS1V2MGpx?oc=5",
-      "published": "2026-12-14T09:55:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "IBO champion Liddard ready for step up - Hearn",
@@ -215,22 +275,10 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "Dmitry Bivol routs Callum Smith, watch full fight video highlights",
-      "link": "https://www.badlefthook.com/boxing-results/121105/dmitry-bivol-routs-callum-smith-watch-full-fight-video-highlights-boxing-news-2026",
-      "published": "2026-12-12T20:39:55+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Dmitry Bivol beats Callum Smith, keeps light heavyweight titles",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEZVd0ZmVFIxMHFLeUZSMGxaT01Ed0lwaVdiek91RGZRV1RPb1R4REFjTmNKaDB0dTlRbm5nTmptbUJNVzE1bllqdkJ0MGNVM3hGdGNTc09hTTNTMWpCaXpQSmJBdG9kYmlHZDhNOEN0ZklvQkoxTlREdmY1bG5ybTloa0VVSmtOU0hZLVpxd1dBNXBud2JBRzEwWG5mVkRJRE9DdGd3?oc=5",
       "published": "2026-12-12T18:26:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Smith beaten by Bivol as two-weight world title dream dashed",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T18:06:22+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "‘Inspiration from Mike Tyson’: Joshua reveals plot to take down ‘rangy’ Fury",
@@ -239,22 +287,10 @@
       "source": "The Guardian"
     },
     {
-      "title": "A 12-round 'clinch-fest'? What can we take away from AJ's win over Fury?",
-      "link": "https://www.skysports.com/watch/video/13622928/fury-vs-joshua-fight-week-daily-what-can-we-take-away-from-ajs-win-over-fury",
-      "published": "2026-12-12T12:01:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "'Fat boy!' - What did AJ say to Fury moments before decision was announced?",
       "link": "https://www.skysports.com/watch/video/13622922/anthony-joshua-vs-tyson-fury-what-did-aj-say-to-fury-moments-before-decision-is-announced",
       "published": "2026-12-12T10:48:00+00:00",
       "source": "Sky Sports"
-    },
-    {
-      "title": "Anthony Joshua to have X-ray on suspected broken jaw after Tyson Fury win",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQejNQU0VuWDJldk5HdUpVSkc0WExMM19yaXJqdTRkQUJuWlJreld1QlV0R1ZqY0NrQzdiVGlIbUFGRG1SdXdvbHBZMTduUWhRU1pLSXJ1R1lERTVlRW1uVy1fQmhfZFBEQlI4WWRMZVBGc3F6SjMtemROdEg4VTc2WXlBNEtPM1B6SXFQRQ?oc=5",
-      "published": "2026-12-12T10:41:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "Anthony Joshua: Tyson Fury should not retire after heavyweight defeat",
@@ -279,12 +315,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDJLSEhhaTA1UHQ3WjlzUlFfVHhwMVBMeE9kaXIzQTBhTFlEYWVLLWN0NUhwcy0yNWpxbGlpM21vM3h5OGotYUNkT1hrWE1jRjBacV9YdEtLNWs5NmFIS005Y0kwa0Z5YjA5eTdNLS1RSWY5ZEd0bUY3UkJaRXlTLTIwR05tOU53bUUzWGdQLW1LNkRqOWVWQ0h0Mmh2dw?oc=5",
       "published": "2026-12-12T09:00:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "'He's finished!' - Should Fury retire after loss to Joshua?",
-      "link": "https://www.skysports.com/watch/video/13622900/should-tyson-fury-retire-after-loss-to-anthony-joshua",
-      "published": "2026-12-12T08:16:00+00:00",
-      "source": "Sky Sports"
     },
     {
       "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
@@ -315,12 +345,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUozNDlRc21FMXVXeHM1OS15ZnZuSW41dEE4UGlEYkFRQUNwaFZKOGtpTG4zdmRGSEI1OUp0OG9Cci1BYkVMS2doZjgyWHQ4UFExcVFCNC12VWFISmt2WGVVQWxqZ3FnY2U5dE80RHhWZ0dKcUR6OXpmSV9EN0YzVVJJeUQ?oc=5",
       "published": "2026-12-12T04:35:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
-      "link": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T04:30:10+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "Anthony Joshua defeats Tyson Fury by majority decision in heavyweight grudge match – as it happened",
@@ -365,12 +389,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Anthony Joshua beats Tyson Fury in long-awaited clash: Highlights and results",
-      "link": "https://www.badlefthook.com/boxing-results/121059/anthony-joshua-beats-tyson-fury-long-awaited-clash-highlights-netflix-boxing-news-2026",
-      "published": "2026-12-12T03:11:40+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRPOUh1dmhJd2ZMX20tUlh6Y29SSklsQjdZUnExLVNhWnl6UldrT3lTbElxMmFKYXJpUVNkazdfREE2aFVpckJrYjA2ODBKb3oxUVJjRTdSSXZ6eHhPZjE2cGRtNXotVjVDNkFJWnMwNGNoT20tSEYySlptREJlRF9iWWtKQzZOZjJEQVVlRE1ER0tZeHVCNnFB?oc=5",
       "published": "2026-12-12T02:54:00+00:00",
@@ -383,33 +401,15 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Joshua upsets Fury but heavyweight mega-fight fails to ignite",
-      "link": "https://www.skysports.com/boxing/news/12183/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite",
-      "published": "2026-12-12T01:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Conversations wrapped: who would have won during Fury and Joshua’s peak years?",
       "link": "https://www.theguardian.com/community/2026/dec/11/conversations-wrapped-who-would-have-won-during-fury-and-joshuas-peak-years",
       "published": "2026-12-11T19:53:50+00:00",
       "source": "The Guardian"
     },
     {
-      "title": "VOTE: What should Joshua and Fury do next?",
-      "link": "https://www.skysports.com/boxing/live-blog/12183/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium",
-      "published": "2026-12-11T18:35:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Fury or Joshua? Seven boxing experts predict winner of long-awaited bout",
       "link": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-seven-boxing-experts-predict-winner",
       "published": "2026-12-11T12:00:07+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Sports quiz of the week: Luke Littler, Joshua v Fury and Women’s World Cup",
-      "link": "https://www.theguardian.com/sport/2026/dec/11/sports-quiz-week-womens-world-cup-luke-littler-joshua-fury-football-boxing-darts-golf-basketball",
-      "published": "2026-12-11T08:00:09+00:00",
       "source": "The Guardian"
     },
     {
