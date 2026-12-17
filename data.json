@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:17:40+00:00",
+  "last_updated": "2026-12-17T17:13:13+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,10 +29,70 @@
   ],
   "items": [
     {
+      "title": "High stakes for 'different animal' Cacace against Ball",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:22:48+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Bakole signs with Zuffa Boxing: 'I will take over heavyweight division'",
+      "link": "https://www.skysports.com/boxing/news/12183/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Bentley warns McKenna: I'll come to Ireland and cause an upset!",
+      "link": "https://www.skysports.com/watch/video/13624902/denzel-bentley-warns-aaron-mckenna-ill-come-to-ireland-and-cause-an-upset",
+      "published": "2026-12-17T13:51:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2xGbnl4TnJDYWZuUm9VNGtjMWVfc3AyRTA4M0dBR0tWS19tSV9MMzJtVW8yX25kNkw2anRBSUh6bTBZSmNpZWR0MG9lZ2dEQi1WV3B6UmV6Y3lMZGlZa2Y3a2QwU0xWMzJzZ09WS1c1TWUtT3hoN2FPRUZGdzVXNWNPeTBYMV9IdFNUN1h0d2k5dFZhT1M1X2g2S0UwNUNqdDJTbTI1d2wtUQ?oc=5",
+      "published": "2026-12-17T13:50:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "‘We’ve won the game’: Barry Hearn reacts to reports of Matchroom potentially being sold",
+      "link": "https://www.badlefthook.com/boxing-news/121250/barry-hearn-reacts-to-reports-of-matchroom-potentially-being-sold-boxing-news-2026",
+      "published": "2026-12-17T13:24:25+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "I've always been called slow & now I know why - Joyce",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T06:20:18+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Naoya Inoue vs Bruce Carrington to air worldwide on Netflix",
+      "link": "https://www.badlefthook.com/boxing-news/121247/naoya-inoue-vs-bruce-carrington-to-air-worldwide-on-netflix",
+      "published": "2026-12-17T02:03:08+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Hearn considering offers for Matchroom Sport",
+      "link": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T22:52:08+00:00",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Anthony Cacace vs Nick Ball Predictions: Home advantage for champ against hard-charging challenger",
       "link": "https://www.badlefthook.com/boxing-predictions/121241/cacace-vs-ball-predictions-home-advantage-champ-against-hard-charging-challenger-dazn-boxing-news-2026",
       "published": "2026-12-16T19:55:23+00:00",
       "source": "Bad Left Hook"
+    },
+    {
+      "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Floyd Mayweather Jr.",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUhwb3p0TFdhYzZrQllHTWwzdnE2ZW5JdG5lbVBxZjFFczhQVmpHYXN2ZXpiamR0VEhCY0lrRnFoMjVDbW9hWWdhN1ZRYmlBWnVLcjlRbW9yR3dtOFhaUTdYX0RnQUdzd0FGZlRlVTRXUlNyUGF1LU1hOXJ1NVRWZGRSZXVEV0h1dkI2cVMzNWF4bTh5TEh5QTZ1NE92anRqaHlkRm9KX1JDdFk?oc=5",
+      "published": "2026-12-16T17:41:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Oshae Jones to defend IBF title, seek WBC belt vs. Femke Hermans on Feb. 5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGJYS2dUejdLTFZqMGs2bGFmNFAwQ0p5QUI5by1aOXh1RGxjRUkzNklCZThCZWJoRGxjQnhwUTlCQ1R2U3RHZG1NNFhfZU5leTNMTnB4ckt2c0FPdmlvajZoNFU1eGJDbGhiNy13MUNIMkQ3bFBjMU1rWVp0OFlhN013eDZ1emhudk9XVUo3REhWSW14V3ZkZXBUTUZ2dGJFNnc?oc=5",
+      "published": "2026-12-16T16:52:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Eddie Hearn taking approaches to buy Matchroom 'seriously'",
@@ -107,6 +167,12 @@
       "source": "Sky Sports"
     },
     {
+      "title": "Skye Nicolson signs new multi-year deal with Jake Paul's MVP",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXVhcXB4REVsY1NHaGwzYzJLb3J3NzN6VG5iNjJnTEJrazBDWnpISGRpTGRLVTBqZ1ZsRWJON09vck9sVVc1MHJhbklyMXdIVjB2NlZLZjBLZG9mWG9aNUphaUM2LW9yQUVHZUo2ZWZDazV2OWphOGJocXhsT0FRamZlbnplR0JjMFE?oc=5",
+      "published": "2026-12-15T18:51:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Gassiev to push for shot at AJ's title: 'I can knock any guy out!'",
       "link": "https://www.skysports.com/boxing/news/12183/13624175/fury-vs-joshua-murat-gassiev-to-push-for-his-shot-at-anthony-joshuas-wba-world-title-i-can-knock-any-guy-out",
       "published": "2026-12-15T17:56:00+00:00",
@@ -141,12 +207,6 @@
       "link": "https://www.skysports.com/boxing/news/12183/13622649/jake-paul-says-tommy-fury-has-been-running-from-a-rematch-as-american-open-to-floyd-mayweather-meeting",
       "published": "2026-12-15T09:00:00+00:00",
       "source": "Sky Sports"
-    },
-    {
-      "title": "Cacace one of the best we've had - McCullough",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:08:00+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "Warren: Dubois would take Joshua rematch 'in a heartbeat'",
@@ -197,12 +257,6 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
-      "link": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
-      "published": "2026-12-14T15:10:44+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Warren: AJ 'pinched the fight' from Fury with clinching 'tactics'",
       "link": "https://www.skysports.com/boxing/news/12183/13623779/anthony-joshua-pinched-the-fight-from-tyson-fury-as-referee-should-have-penalised-clinching-says-frank-warren",
       "published": "2026-12-14T14:35:00+00:00",
@@ -239,18 +293,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Devin Haney vs Liam Paro, Yoka-Miller, Cacace-Ball, Khyzhniak, and more: Boxing schedule and previews for December 18-20, 2026",
-      "link": "https://www.badlefthook.com/boxing-schedule/121197/how-to-watch-devin-haney-liam-paro-tony-yoka-miller-cacace-ball-khyzhiak-streaming-tv-schedule-boxing-news-2026",
-      "published": "2026-12-13T22:06:38+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Price v Shields hopes hit by US fighter's Olympics bid",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T20:18:16+00:00",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Claressa Shields enters USA Boxing event, could start path to 3rd Olympic gold",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWp1bVRoWEJtNzJPaXBqd01SZjJDbTZjZTJxSEFwQjBWTGV1cjFHYk5jaFBpSzUwSW1kUkJZOTF5OWdRUnVMZFJhYXpyc2l5SHZ0b1ItcWJJTDZ0NnJBN2psbDVzVUQybDJOU3hkZGRJVVVvenMtNlNrbGhhVjM0Rk1xQnNSQk1lMkdXNUNYRlNYbDJCeVFFQQ?oc=5",
       "published": "2026-12-13T19:56:00+00:00",
@@ -279,12 +321,6 @@
       "link": "https://www.theguardian.com/sport/2026/dec/13/tyson-fury-anthony-joshua-opinion-alex-reid-boxing",
       "published": "2026-12-13T15:00:08+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "Smith falls short as classy Bivol defends world titles",
-      "link": "https://www.bbc.co.uk/sport/boxing/videos/cqlyk8p8k3njo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T10:00:05+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
@@ -341,12 +377,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Joshua rules out retirement, for himself and Fury",
-      "link": "https://www.skysports.com/boxing/news/12183/13622882/anthony-joshua-rules-out-retirement-for-himself-and-tyson-fury-its-tough-to-leave-the-game-ive-got-loads-left",
-      "published": "2026-12-12T06:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Anthony Joshua revels in moment of rock’n’roll glory to depose karaoke king Fury | Alex Reid",
       "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-tyson-fury-boxing-fight-rock-n-roll-glory-karaoke-king",
       "published": "2026-12-12T05:12:30+00:00",
@@ -383,24 +413,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Fury vs. Joshua: Jake Paul bets $1 million on AJ -- and wins!",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0tXbWtuTVctVXgzSnNhaGNuQzVEcTNsai01S3BlbGpxUFpwTVB0UkxDSHdKQkRwQlhfeGJPZm00RE1weDVrOEFRZGppck9sT1EtdDJpSDVvc1JKWmNzTGVUWjB2WkFiWDdwem53dXM4U05xWW1QclFjdlRaTmV5MGg5VGlfSElLNWZR?oc=5",
-      "published": "2026-12-12T03:47:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Anthony Joshua after Tyson Fury win: 'Forgive me' for missing daughter's birth",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQTdtZGVQSlpPcVY4WlNBYlFtcmhZaHp6b2hjc2VWRW1hYWZDVHdWS3JiN1lJZXJTZUVnZlkzVUVEMUU3QkJRaGFlZEVCX3R3Y1I1NjZjbE5FdmEwR3JvaThkSjl0RUk3Ymc5Mk9laDF1aUlRV29UMVE0cnBxdlZMbTc0VlpXMW53WUE?oc=5",
-      "published": "2026-12-12T03:37:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Haye: Fury suffered 'humiliation' in defeat to Joshua",
-      "link": "https://www.skysports.com/boxing/news/12183/13622879/fury-vs-joshua-former-world-heavyweight-champion-david-haye-says-tyson-fury-was-subjected-to-a-humiliation-by-anthony-joshua",
-      "published": "2026-12-12T03:35:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRPOUh1dmhJd2ZMX20tUlh6Y29SSklsQjdZUnExLVNhWnl6UldrT3lTbElxMmFKYXJpUVNkazdfREE2aFVpckJrYjA2ODBKb3oxUVJjRTdSSXZ6eHhPZjE2cGRtNXotVjVDNkFJWnMwNGNoT20tSEYySlptREJlRF9iWWtKQzZOZjJEQVVlRE1ER0tZeHVCNnFB?oc=5",
       "published": "2026-12-12T02:54:00+00:00",
@@ -429,18 +441,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0psmzp1?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T01:02:00+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "Trump signs Ali Boxing Act, sets minimum earnings, benefits",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlGUnNnTjk3UXl5WTFlRmxNaVFHQ3hyT0FrZkliTkFLVnR5WThEVnR5SklEbjluX3Z5Mk5YanpkajhFOVBGTlFsOUV0UjBDNmtEVlBBTkhMVlhUazUtMTJQckx3X2hTVm42U0k5TjJhb1g1UHFiSzhLN2tWN1Z3cXFJYlpKaVI2VlpvaDZ3a00wYnRTZGFoZTItb0dmejF0S2c?oc=5",
-      "published": "2026-12-10T22:02:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Khelif back in ring with restored mental health for pro debut",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLUVHZXIzcUN3TlYzUE5kZlF6Z0duUWxTSkxFZjdqVmRQZmVPWHBXZEZCMHNxSjFmZjhBV1FZYzQ2aEVObWl2Zmc0dk52cmNqelNlb3g5U0VXTkgtSTdMZUFqd3FYb21wZXhyNktmZTVkbV9iWUU5S0k3TXNjYzdYVU02cVJLTUZVQ3h1UTQ5MmRxMmhEX3VLamdxUzRYdw?oc=5",
-      "published": "2026-12-10T21:21:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "5 Live Boxing with Steve Bunce",
