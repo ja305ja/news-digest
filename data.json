@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T17:13:13+00:00",
+  "last_updated": "2026-12-18T16:46:23+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -28,6 +28,66 @@
     }
   ],
   "items": [
+    {
+      "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
+      "link": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
+      "published": "2026-12-18T15:57:32+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Usyk: Fury didn't box against AJ like he did against me. What happened?",
+      "link": "https://www.skysports.com/boxing/news/12183/13625347/oleksandr-usyk-tyson-fury-didnt-box-against-anthony-joshua-like-he-did-against-me-i-dont-know-what-happened",
+      "published": "2026-12-18T15:15:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Arthur boys look to follow dad's footsteps to boxing summit",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T09:11:20+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sports quiz of the week: festive football, darts drama and a special signing",
+      "link": "https://www.theguardian.com/sport/2026/dec/18/sports-quiz-week-football-boxing-cricket-athletics-darts-rugby-golf",
+      "published": "2026-12-18T08:00:04+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
+      "link": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
+      "published": "2026-12-18T00:28:49+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Purse Bid Day: Zuffa snags Schofield vs Valenzuela, GBP gets Munguia vs Melikuziev",
+      "link": "https://www.badlefthook.com/boxing-news/121279/purse-bid-day-zuffa-snags-schofield-vs-valenzuela-gbp-gets-munguia-vs-melikuziev",
+      "published": "2026-12-17T21:36:08+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Devin Haney vs Liam Paro Predictions: Who takes home two belts in welterweight unification?",
+      "link": "https://www.badlefthook.com/boxing-predictions/121274/haney-vs-paro-predictions-who-takes-home-two-belts-welterweight-unification-dazn-boxing-news-2026",
+      "published": "2026-12-17T20:12:54+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
+      "link": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
+      "published": "2026-12-17T19:42:09+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Fury's manager believes he'll fight on and eyes AJ rematch",
+      "link": "https://www.skysports.com/boxing/news/12183/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
+      "published": "2026-12-17T18:20:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Junto Nakatani vs Ramon Cardenas, three more title fights set for February 14th in Tokyo",
+      "link": "https://www.badlefthook.com/boxing-news/121257/junto-nakatani-vs-ramon-cardenas-three-more-title-fights-set-for-february-14th-in-tokyo",
+      "published": "2026-12-17T17:54:53+00:00",
+      "source": "Bad Left Hook"
+    },
     {
       "title": "High stakes for 'different animal' Cacace against Ball",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=RSS&at_campaign=rss",
@@ -107,12 +167,6 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-      "link": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-      "published": "2026-12-16T15:04:00+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Cacace v Ball to be broadcast on BBC Radio 5 Live",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cmvg2x7n8dd9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T11:33:12+00:00",
@@ -167,7 +221,7 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Skye Nicolson signs new multi-year deal with Jake Paul's MVP",
+      "title": "Skye Nicolson signs new multiyear deal with Jake Paul's MVP",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXVhcXB4REVsY1NHaGwzYzJLb3J3NzN6VG5iNjJnTEJrazBDWnpISGRpTGRLVTBqZ1ZsRWJON09vck9sVVc1MHJhbklyMXdIVjB2NlZLZjBLZG9mWG9aNUphaUM2LW9yQUVHZUo2ZWZDazV2OWphOGJocXhsT0FRamZlbnplR0JjMFE?oc=5",
       "published": "2026-12-15T18:51:00+00:00",
       "source": "ESPN (via Google News)"
@@ -185,22 +239,10 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "‘It all worked itself out’: Devin Haney talks VADA testing for Liam Paro fight",
-      "link": "https://www.badlefthook.com/boxing-news/121227/devin-haney-talks-vada-testing-for-liam-paro-fight-boxing-news-2026",
-      "published": "2026-12-15T13:46:27+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Fury-Joshua TV audience smaller than Paul-Joshua",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T13:19:41+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "‘Very much an anticlimax’: Frank Warren reacts to Anthony Joshua’s win over Tyson Fury",
-      "link": "https://www.badlefthook.com/boxing-news/121223/frank-warren-reacts-to-anthony-joshuas-win-over-tyson-fury-boxing-news-2026",
-      "published": "2026-12-15T12:58:29+00:00",
-      "source": "Bad Left Hook"
     },
     {
       "title": "Paul says Tommy Fury is running from a rematch",
@@ -233,40 +275,16 @@
       "source": "The Guardian"
     },
     {
-      "title": "Moses Itauma vs Arslanbek Makhmudov official for February 6th in London",
-      "link": "https://www.badlefthook.com/boxing-news/121220/moses-itauma-vs-arslanbek-makhmudov-official-for-february-6th-in-london",
-      "published": "2026-12-14T17:14:40+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Shields reveals shock attempt to win third Olympic gold medal in LA",
       "link": "https://www.skysports.com/boxing/news/12183/13623843/claressa-shields-is-serious-about-targeting-a-third-gold-medal-at-la-olympics-says-promoter-dmitriy-salita",
       "published": "2026-12-14T16:54:00+00:00",
       "source": "Sky Sports"
     },
     {
-      "title": "Turki Alalshikh targets Mexico for proposed Oleksandr Usyk vs David Benavidez fight",
-      "link": "https://www.badlefthook.com/boxing-news/121211/turki-alalshikh-targets-oleksandr-usyk-vs-david-benavidez-fight-in-mexico-boxing-news-2026",
-      "published": "2026-12-14T16:10:57+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "‘I’m going to wipe him out’: Dana White says he’ll claim eventual win over rival Eddie Hearn",
-      "link": "https://www.badlefthook.com/boxing-news/121207/dana-white-expects-to-claim-eventual-win-over-rival-eddie-hearn-boxing-news-2026",
-      "published": "2026-12-14T15:28:48+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Warren: AJ 'pinched the fight' from Fury with clinching 'tactics'",
       "link": "https://www.skysports.com/boxing/news/12183/13623779/anthony-joshua-pinched-the-fight-from-tyson-fury-as-referee-should-have-penalised-clinching-says-frank-warren",
       "published": "2026-12-14T14:35:00+00:00",
       "source": "Sky Sports"
-    },
-    {
-      "title": "Itauma to fight Makhmudov in February in London",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T10:01:17+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "Itauma faces Makhmudov in high-risk return",
@@ -335,12 +353,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Hrgovic: Fury should retire for real after Joshua loss",
-      "link": "https://www.skysports.com/boxing/news/12183/13622934/filip-hrgovic-urges-tyson-fury-to-retire-for-real-after-underwhelming-performance-against-anthony-joshua",
-      "published": "2026-12-13T07:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Dmitry Bivol beats Callum Smith, keeps light heavyweight titles",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEZVd0ZmVFIxMHFLeUZSMGxaT01Ed0lwaVdiek91RGZRV1RPb1R4REFjTmNKaDB0dTlRbm5nTmptbUJNVzE1bllqdkJ0MGNVM3hGdGNTc09hTTNTMWpCaXpQSmJBdG9kYmlHZDhNOEN0ZklvQkoxTlREdmY1bG5ybTloa0VVSmtOU0hZLVpxd1dBNXBud2JBRzEwWG5mVkRJRE9DdGd3?oc=5",
       "published": "2026-12-12T18:26:00+00:00",
@@ -407,12 +419,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
-      "link": "https://www.skysports.com/watch/video/13622880/highlights-anthony-joshua-humbles-the-gypsy-king-aj-outwits-tyson-fury-in-tactical-battle",
-      "published": "2026-12-12T03:50:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRPOUh1dmhJd2ZMX20tUlh6Y29SSklsQjdZUnExLVNhWnl6UldrT3lTbElxMmFKYXJpUVNkazdfREE2aFVpckJrYjA2ODBKb3oxUVJjRTdSSXZ6eHhPZjE2cGRtNXotVjVDNkFJWnMwNGNoT20tSEYySlptREJlRF9iWWtKQzZOZjJEQVVlRE1ER0tZeHVCNnFB?oc=5",
       "published": "2026-12-12T02:54:00+00:00",
@@ -428,12 +434,6 @@
       "title": "Conversations wrapped: who would have won during Fury and Joshua’s peak years?",
       "link": "https://www.theguardian.com/community/2026/dec/11/conversations-wrapped-who-would-have-won-during-fury-and-joshuas-peak-years",
       "published": "2026-12-11T19:53:50+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Fury or Joshua? Seven boxing experts predict winner of long-awaited bout",
-      "link": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-seven-boxing-experts-predict-winner",
-      "published": "2026-12-11T12:00:07+00:00",
       "source": "The Guardian"
     },
     {
