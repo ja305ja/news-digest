@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:09:09+00:00",
+  "last_updated": "2026-12-21T20:14:57+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,7 +29,55 @@
   ],
   "items": [
     {
-      "title": "Floyd Mayweather bets $1M on Jake Paul to lose next fight",
+      "title": "Edgar Berlanga set to face Connor Coyle, January 29",
+      "link": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
+      "published": "2026-12-21T17:41:02+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Mayer explains Cameron feud: 'I was surprised at how angry she got'",
+      "link": "https://www.skysports.com/boxing/news/12183/13626576/mikaela-mayer-explains-how-chantelle-cameron-feud-ignited-before-and-after-fight-i-was-surprised-at-how-angry-she-got",
+      "published": "2026-12-21T17:30:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
+      "link": "https://www.skysports.com/boxing/news/12183/13626542/edgar-berlanga-will-fight-northern-irelands-unbeaten-connor-coyle-on-january-29-in-las-vegas-live-on-sky-sports",
+      "published": "2026-12-21T16:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "After Fury-Joshua, British boxing heads into new era",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T12:11:43+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Cacace could be Ireland's greatest - Frampton",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cqn77lrm0evno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:21:54+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
+      "published": "2026-12-20T23:37:46+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
+      "link": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
+      "published": "2026-12-20T17:01:32+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Miller stops Yoka after climbing off the canvas",
+      "link": "https://www.skysports.com/boxing/news/12183/13626155/jarrell-miller-stops-tony-yoka-after-climbing-off-the-canvas-in-dramatic-heavyweight-fight-in-ghana",
+      "published": "2026-12-20T15:59:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkJJU2hidEdGOXRpckNxUzJtVFVmSFdsVWRNc25BRkFIZDVyS3daaklEQ1dyX1pHQkZQdDRSR0Q2dDNqeVJOUE5rYXRNWGFYMTRlSDlGZnVOMVdjMDJ3X3VEWXVhaXo1dVYxRVYyUHFiMHlQdXU0ZnhqYnpwMzJWMFY3ZEN5MWlfcE91MWNmd0tHUm96b3c?oc=5",
       "published": "2026-12-20T14:23:00+00:00",
       "source": "ESPN (via Google News)"
@@ -215,12 +263,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Junto Nakatani vs Ramon Cardenas, three more title fights set for February 14th in Tokyo",
-      "link": "https://www.badlefthook.com/boxing-news/121257/junto-nakatani-vs-ramon-cardenas-three-more-title-fights-set-for-february-14th-in-tokyo",
-      "published": "2026-12-17T17:54:53+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Bakole signs with Zuffa Boxing: 'I will take over heavyweight division'",
       "link": "https://www.skysports.com/boxing/news/12183/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
       "published": "2026-12-17T16:00:00+00:00",
@@ -237,12 +279,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2xGbnl4TnJDYWZuUm9VNGtjMWVfc3AyRTA4M0dBR0tWS19tSV9MMzJtVW8yX25kNkw2anRBSUh6bTBZSmNpZWR0MG9lZ2dEQi1WV3B6UmV6Y3lMZGlZa2Y3a2QwU0xWMzJzZ09WS1c1TWUtT3hoN2FPRUZGdzVXNWNPeTBYMV9IdFNUN1h0d2k5dFZhT1M1X2g2S0UwNUNqdDJTbTI1d2wtUQ?oc=5",
       "published": "2026-12-17T13:50:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "‘We’ve won the game’: Barry Hearn reacts to reports of Matchroom potentially being sold",
-      "link": "https://www.badlefthook.com/boxing-news/121250/barry-hearn-reacts-to-reports-of-matchroom-potentially-being-sold-boxing-news-2026",
-      "published": "2026-12-17T13:24:25+00:00",
-      "source": "Bad Left Hook"
     },
     {
       "title": "I've always been called slow & now I know why - Joyce",
@@ -305,18 +341,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "AJ visits children in hospital and shows them new world title",
-      "link": "https://www.skysports.com/watch/video/13624232/anthony-joshua-visits-children-to-spread-christmas-cheer-at-watford-general-hospital",
-      "published": "2026-12-15T21:20:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
-      "link": "https://www.skysports.com/boxing/news/12183/13624111/skye-nicolson-extends-deal-with-jake-pauls-most-valuable-promotions-as-she-looks-to-chase-undisputed-championship-glory",
-      "published": "2026-12-15T19:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Skye Nicolson signs new multiyear deal with Jake Paul's MVP",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXVhcXB4REVsY1NHaGwzYzJLb3J3NzN6VG5iNjJnTEJrazBDWnpISGRpTGRLVTBqZ1ZsRWJON09vck9sVVc1MHJhbklyMXdIVjB2NlZLZjBLZG9mWG9aNUphaUM2LW9yQUVHZUo2ZWZDazV2OWphOGJocXhsT0FRamZlbnplR0JjMFE?oc=5",
       "published": "2026-12-15T18:51:00+00:00",
@@ -335,40 +359,16 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Warren: Dubois would take Joshua rematch 'in a heartbeat'",
-      "link": "https://www.skysports.com/boxing/news/12183/13623952/daniel-dubois-would-take-anthony-joshua-rematch-in-a-heartbeat-promoter-frank-warren-says-after-tyson-fury-defeat",
-      "published": "2026-12-15T06:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "5 Live Boxing with Steve Bunce",
       "link": "https://www.bbc.co.uk/sounds/play/p0pt826g?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T21:15:00+00:00",
       "source": "BBC Sport"
     },
     {
-      "title": "Fury does not need to fight any more - Warren",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T19:03:29+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Frank Warren open to making Anthony Joshua vs. Daniel Dubois rematch in 2027",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkQ2MXVVQnd1YWN6UFNFc2JqUTlpVXJmU1k1MUp2RGZsamhwcUpUME56ZndHMzlqeW9PNkZaRVZmQU85RWxXbkNkMV9wZ3NiWnlYLTh6bGRMSnZabVZJdDJkR0ZDY2tuM2pKVV9RWVhtVEpUamEyQmVRMEdSQ3k4NmtIeFZNUngwck1WUHc0bzRYZlNCSEdNMllXOVRhQQ?oc=5",
-      "published": "2026-12-14T18:02:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Itauma understands boos at Joshua’s win over Fury: ‘People want to see someone hurt’",
       "link": "https://www.theguardian.com/sport/2026/dec/14/moses-itauma-understands-boos-anthony-joshua-tyson-fury-boxing",
       "published": "2026-12-14T17:25:51+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "Moses Itauma return to ring confirmed with Arslanbek Makhmudov fight in February",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXZaV09weEJOWnlvTW1aUmtaeGhFd0Q0aU1fSHpXOUltMkdhUnZ5ZkgyUGFaaWRmZi1lajVfS01TX2dmQ3NxbHpycWdaWTBxTDVxaEhUenQzUS1rMjZhUTJwY2xyZnA4NVFCeW5tcnRrazRDRjJCamdsSjZsVEdnUC1lbFlQeElJNkNPUkpYWURveG1IaEJmZmhZS1V2MGpx?oc=5",
-      "published": "2026-12-14T09:55:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "Joshua-Fury delivered a sham fight but boxers recognised limitations to put safety first | Donald McRae",
@@ -386,12 +386,6 @@
       "title": "Taylor wins Lifetime Achievement Award",
       "link": "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T18:58:11+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Taylor honoured with Lifetime Achievement award",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T18:56:38+00:00",
       "source": "BBC Sport"
     },
     {
@@ -446,6 +440,12 @@
       "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5",
       "published": "2026-12-11T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Ryan Garcia, Teofimo Lopez to meet in showdown of welterweight champions Feb. 6",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFhabERGdEw4WGstNWxtdEx4QTBsdkJGbDlfc3dLTkdLamJjR0FwMEFxRUE0ejduc0Y5enFUSENPVWpzcHpxOGJ5ZHVjZUtERVkxZmZkR0kwRVB1aWFRazVvNmRGNG1HbzFfcWxKcktIaDRJREFFVThrWWtyTGR5cUEtRlJONXV6OEo3Rk51eGdldUtuc0V1X21wTUxyS0tW?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     }
   ]
