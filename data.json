@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T17:58:26+00:00",
+  "last_updated": "2026-12-23T17:54:08+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,16 +29,88 @@
   ],
   "items": [
     {
+      "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
+      "link": "https://www.skysports.com/boxing/news/12183/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
+      "published": "2026-12-23T15:16:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzdMVU04N3RRejBUNEI5ZjI2ZktlakhqZ00yQXZLaVNDS3BGTlBrYi1mSEhLQlBOMXVlS0tCRlYtMTJFMzI4T2NDeEtLS1hmTFhwRl9wV3FyQ3V6WW5xbkR6Wjl1ZkZZV3NKZEVqMTJicVY1ZndUcjllMzRBc0dTdUJFdl94SURVTDlScUNFQ3E2bnZ1TklOWjdQaFdsdw?oc=5",
+      "published": "2026-12-23T12:46:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Yafai fighting back from nightmare year to start world title charge",
+      "link": "https://www.skysports.com/boxing/news/12183/13627065/galal-yafai-fighting-back-from-nightmare-year-to-start-world-title-charge-it-was-coming-together-then-came-crashing-down",
+      "published": "2026-12-23T12:08:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Whyte wants 'quick fight' with Fisher after KO win in comeback fight",
+      "link": "https://www.skysports.com/boxing/news/12183/13626915/dillian-whyte-says-he-would-demolish-johnny-fisher-in-a-quick-fight-after-returning-with-a-first-round-ko-win",
+      "published": "2026-12-23T08:45:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Highlights: The Body Snatcher is BACK! Dillian Whyte returns with vicious KO",
+      "link": "https://www.skysports.com/watch/video/13627002/highlights-the-bodysnatcher-is-back-dillian-whyte-returns-with-vicious-ko",
+      "published": "2026-12-23T08:34:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T07:28:17+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Julian Clary, Lena Dunham, Bez, Sandra Oh and more! The best Guardian portraits of 2026 – in pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/23/julian-clary-lena-dunham-bez-sandra-oh-and-more-the-best-guardian-portraits-of-2026-in-pictures",
+      "published": "2026-12-23T07:00:26+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
+      "link": "https://www.skysports.com/boxing/news/12183/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
+      "published": "2026-12-23T06:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "‘They never faced a fighter like me’: Teofimo Lopez talks upcoming unification with Ryan Garcia",
+      "link": "https://www.badlefthook.com/boxing-news/121461/teofimo-lopez-talks-upcoming-unification-with-ryan-garcia-boxing-news-2026",
+      "published": "2026-12-22T21:57:29+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "IBF orders middleweight champ Aaron McKenna to face Amari Jones",
+      "link": "https://www.badlefthook.com/boxing-news/121457/ibf-orders-middleweight-champ-aaron-mckenna-to-face-amari-jones",
+      "published": "2026-12-22T19:14:05+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Brook to come out of retirement to face Eubank in Manchester",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T18:46:10+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Chris Eubank Jr vs Kell Brook official for March 6th on DAZN",
+      "link": "https://www.badlefthook.com/boxing-news/121453/chris-eubank-jr-vs-kell-brook-official-for-march-6th-on-dazn",
+      "published": "2026-12-22T18:16:34+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
       "title": "Doumbe vows to end Jake Paul's boxing career",
       "link": "https://www.skysports.com/boxing/news/12183/13626873/jake-paul-vs-cedric-doumbe-kickboxing-star-vows-to-end-pauls-boxing-career-ill-ko-him-in-the-third-or-fourth-round",
       "published": "2026-12-22T16:54:00+00:00",
       "source": "Sky Sports"
     },
     {
-      "title": "Brook to come out of retirement to face Eubank in Manchester",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:37:29+00:00",
-      "source": "BBC Sport"
+      "title": "Kell Brook to end retirement, face Chris Eubank Jr. in March fight",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcWdKdFBvS3ROQzFCTnNITFcyNWlrOGtTRDZic0pXTlZNaE1OLVhiWGgwRDVkYmd3NmpEeEZCYlZBRjU1SG9SdGlNMnp6Q2ZYRE11YU5zWWR3VHFBNnQxeFE1ZkhyY2ZxSkk1R1JkVEZURmNJcTNQQkx4TFJicmF6Y3NxRzRmUjUyYldwTkxFWTB1ZDU2?oc=5",
+      "published": "2026-12-22T16:35:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
@@ -109,7 +181,7 @@
     {
       "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
-      "published": "2026-12-20T23:38:37+00:00",
+      "published": "2026-12-20T23:35:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -221,40 +293,16 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Dubois rematch in AJ's sights as team eyes undisputed title dream",
-      "link": "https://www.skysports.com/boxing/news/12183/13625615/anthony-joshua-has-rematch-with-daniel-dubois-in-his-sights-as-team-eyes-dream-undisputed-title-fight-to-end-career",
-      "published": "2026-12-19T13:45:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Miller wants AJ fight next: 'I'm ready to negotiate right now!'",
-      "link": "https://www.skysports.com/boxing/news/12183/13625538/jarrell-miller-wants-anthony-joshua-fight-next-after-tony-yoka-im-ready-to-negotiate-right-now",
-      "published": "2026-12-19T07:30:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "5 Live Boxing with Steve Bunce",
       "link": "https://www.bbc.co.uk/sounds/play/p0pv2wj0?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T21:46:00+00:00",
       "source": "BBC Sport"
     },
     {
-      "title": "Bakole and Fisher set to make return on Zuffa Boxing 17",
-      "link": "https://www.skysports.com/boxing/news/12183/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february",
-      "published": "2026-12-18T17:50:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
       "link": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
       "published": "2026-12-18T15:57:32+00:00",
       "source": "Bad Left Hook"
-    },
-    {
-      "title": "Usyk questions Fury tactics - but open to trilogy fight",
-      "link": "https://www.skysports.com/boxing/news/12183/13625347/oleksandr-usyk-tyson-fury-didnt-box-against-anthony-joshua-like-he-did-against-me-i-dont-know-what-happened",
-      "published": "2026-12-18T15:15:00+00:00",
-      "source": "Sky Sports"
     },
     {
       "title": "Devin Haney is focused on Liam Paro but bigger fights could await in 2027",
@@ -287,30 +335,6 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "Purse Bid Day: Zuffa snags Schofield vs Valenzuela, GBP gets Munguia vs Melikuziev",
-      "link": "https://www.badlefthook.com/boxing-news/121279/purse-bid-day-zuffa-snags-schofield-vs-valenzuela-gbp-gets-munguia-vs-melikuziev",
-      "published": "2026-12-17T21:36:08+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Devin Haney vs Liam Paro Predictions: Who takes home two belts in welterweight unification?",
-      "link": "https://www.badlefthook.com/boxing-predictions/121274/haney-vs-paro-predictions-who-takes-home-two-belts-welterweight-unification-dazn-boxing-news-2026",
-      "published": "2026-12-17T20:12:54+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Boxing Mailbag: What if Showtime survived? Promoter bachelor parties! Mascots! And more!",
-      "link": "https://www.badlefthook.com/boxing-commentary-opinion/121262/boxing-mailbag-what-if-showtime-survived-promoter-bachelor-parties-mascots-and-more",
-      "published": "2026-12-17T19:42:09+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Fury's manager believes he'll fight on and eyes AJ rematch",
-      "link": "https://www.skysports.com/boxing/news/12183/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
-      "published": "2026-12-17T18:20:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2xGbnl4TnJDYWZuUm9VNGtjMWVfc3AyRTA4M0dBR0tWS19tSV9MMzJtVW8yX25kNkw2anRBSUh6bTBZSmNpZWR0MG9lZ2dEQi1WV3B6UmV6Y3lMZGlZa2Y3a2QwU0xWMzJzZ09WS1c1TWUtT3hoN2FPRUZGdzVXNWNPeTBYMV9IdFNUN1h0d2k5dFZhT1M1X2g2S0UwNUNqdDJTbTI1d2wtUQ?oc=5",
       "published": "2026-12-17T13:50:00+00:00",
@@ -320,12 +344,6 @@
       "title": "I've always been called slow & now I know why - Joyce",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T06:20:18+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Hearn considering offers for Matchroom Sport",
-      "link": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T22:52:08+00:00",
       "source": "BBC Sport"
     },
     {
@@ -361,13 +379,7 @@
     {
       "title": "Imane Khelif wins pro boxing debut 2 years after Olympic sex eligibility dispute",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXVVYjFWTW03a0huTUlXWl9OeDB3WDBoXzlnWXk3dVl3R1FCeTRpaG12VlI0eTNjMlZIcUhBM25WTGpHemVwOWxSdmdJOUdIX21JQWUzNU15cHRwYm9NNlVDUl9JUV9DZWRKRGRaMUJzWnlyNFFsZHRPUWg3LV9sWGlNZXhjQUU4b2dQX19uenBvSDROaTAzR0E0SkpMb3Z0RjlFYnBHMHpaUEE?oc=5",
-      "published": "2026-12-15T23:54:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Tyson Fury vs. Anthony Joshua draws far fewer Netflix viewers than Jake Paul-Joshua",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWk9hSVpRN081Y21jTmE0aDBsOTRBLWpsQktBV1h3dGRHLVBuMlpLcnNnMU4yOWZZVVowRFY5SWtJeHFtVTlUSFRCdDNRV200ZVJYS0NGSUZvUUZBWFl6bGZyMEVMM2FvUFpWMVdRekVPUnUxY2IwVkFzUG05ZV8xdzI4X2duZHpBTTk2SFpocGJXWVBfY0tRVGRpRmI4QURRX1k0?oc=5",
-      "published": "2026-12-15T14:36:00+00:00",
+      "published": "2026-12-15T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -435,18 +447,6 @@
       "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-tyson-fury-boxing-fight-rock-n-roll-glory-karaoke-king",
       "published": "2026-12-12T05:12:30+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "‘We conquered’: Anthony Joshua beats Tyson Fury in heavyweight showdown – in pictures",
-      "link": "https://www.theguardian.com/sport/gallery/2026/dec/12/we-conquered-anthony-joshua-beats-tyson-fury-in-wba-heavyweight-showdown-in-pictures",
-      "published": "2026-12-12T04:42:38+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "ESPN (via Google News)"
     }
   ]
 }
