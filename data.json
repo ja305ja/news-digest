@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T17:44:29+00:00",
+  "last_updated": "2026-12-25T17:45:12+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,6 +29,90 @@
   ],
   "items": [
     {
+      "title": "Boxing Mailbag: Giving gifts to fighters, covering up Santa’s infidelity, and more!",
+      "link": "https://www.badlefthook.com/boxing-commentary-opinion/121472/boxing-mailbag-giving-gifts-to-fighters-covering-up-santas-infidelity-and-more",
+      "published": "2026-12-25T17:01:58+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "'Back to the drawing board': Jake Paul vows to return after Cedric Doumbé loss",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGNfSHQ4c3VDbUNmcnJEb1dWUFpvSWJxX3lfd0JBcGtyWnpHTWMwU0N1RVpMVmVfb3J1RU1pNVJaSUhBSVFjUGZhQUJtcmVmcWhSV3o4bXpMTVVSc1Zua2FRZHlpYmlyb0tPSWJMTktsTHhlWndteDJQZXNuVFZnM3RxaTdaNTQ?oc=5",
+      "published": "2026-12-25T15:49:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
+      "link": "https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring",
+      "published": "2026-12-25T09:28:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "The stories that defined sport in 2026",
+      "link": "https://www.skysports.com/football/news/12183/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "published": "2026-12-25T08:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Britain's Cameron beats Mayer to retain world titles",
+      "link": "https://www.skysports.com/boxing/news/12183/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
+      "published": "2026-12-25T06:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Jake Paul’s boxing comeback ends in Christmas Day disaster in Dubai – in pictures",
+      "link": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
+      "published": "2026-12-25T01:48:16+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Jake Paul tested his limits in boxing, now he's going back to his YouTube roots",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHkyVDdseWF0WmZTQ0I4YzlEb1BfRmNLM3c3cU9lZS1rMzJZQ2xlRmdORU5BMldtMGR5a1hHSkEtdEdrYkY5QjJDRWt5YTdQN3QtTkhLNVhGUVFSa24xM3ZYSzVfRzVUa3N1UHRoUXJuQjlpbGp5YmNUSWdINGVIZmFobE1lRkE?oc=5",
+      "published": "2026-12-25T01:28:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Jake Paul gets knocked out by Cedric Doumbe in sixth round",
+      "link": "https://www.badlefthook.com/boxing-news/121465/jake-paul-knocked-out-cold-by-cedric-doumbe-boxing-news-2026",
+      "published": "2026-12-25T00:35:35+00:00",
+      "source": "Bad Left Hook"
+    },
+    {
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:52:31+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Ryan Garcia, Francis Ngannou react to Jake Paul's KO loss to Cedric Doumbe",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDRqVUtPMDIzX3lPNzBPdnloVjhZZFdHMF9tMXd4dFBmb0RQcHV2d1JONWxUS2dMVl9raEVWOVViM1daOGxBb1U0bnZDYUpBZ3A4OUhFNTZHbXRSaUdZQkhrQW9zTEpEZVh2R0lsQXFYYXRhNkk1RHRPNGpBYjE5aEREbS1CckZSem81ckM2a3dSTW1jek9kQ0MtNzFWX3hZTWc?oc=5",
+      "published": "2026-12-24T23:30:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+      "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+      "published": "2026-12-24T23:25:20+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0xock9URzIzQl9XVmJVVC01VG5pY0h2UWU0ZmctaHg0NXMzcWMxai1faHpHRjlETkJRMTRBa1FIR3dDYWN4eFE3LW05dG5odTdwMHBtTEI1VHEzdHdtRE1ZYVY5U0poZG9PWE1kY1NwY3BlSjdvamg4dmc2YTdBVFZnVF9FM3RnaWs0cUhJeEpReVg4LXFiaGw4TXB3OUsxNXlaYnNB?oc=5",
+      "published": "2026-12-24T23:03:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Cameron outpoints Mayer in rematch, retains unified junior middleweight title",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkdFcDd0Yzg0VWJVZU40UlNTNlZlYmlacGFFaVNoUzhDYVc5Z2I1WVZwZy04aVR0VFU4dUU5WDFlakhLUlRJT3FYbjNuZUxlMk5Jb1gtbXhYZzZNRkM4ei1iYzdrWDAtY3FUNzRtckFrTnhaTTFZa0JFOTFkQnBJWllCVmdEOE5pTk9sSTkxTkM0LTJIanlKR0Uxd2pBZWRoeGtvdThueHQ?oc=5",
+      "published": "2026-12-24T22:57:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T22:41:12+00:00",
+      "source": "BBC Sport"
+    },
+    {
       "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T09:29:45+00:00",
@@ -50,6 +134,12 @@
       "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
       "link": "https://www.skysports.com/football/news/12183/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
       "published": "2026-12-24T07:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Paul knocked out by Doumbe before announcing KSI fight",
+      "link": "https://www.skysports.com/boxing/news/12183/13627335/jake-paul-knocked-out-by-cedric-doumbe-before-revealing-fight-with-ksi-in-chaotic-announcement",
+      "published": "2026-12-24T06:01:00+00:00",
       "source": "Sky Sports"
     },
     {
@@ -77,12 +167,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzdMVU04N3RRejBUNEI5ZjI2ZktlakhqZ00yQXZLaVNDS3BGTlBrYi1mSEhLQlBOMXVlS0tCRlYtMTJFMzI4T2NDeEtLS1hmTFhwRl9wV3FyQ3V6WW5xbkR6Wjl1ZkZZV3NKZEVqMTJicVY1ZndUcjllMzRBc0dTdUJFdl94SURVTDlScUNFQ3E2bnZ1TklOWjdQaFdsdw?oc=5",
-      "published": "2026-12-23T12:46:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Yafai fighting back from nightmare year to start world title charge",
       "link": "https://www.skysports.com/boxing/news/12183/13627065/galal-yafai-fighting-back-from-nightmare-year-to-start-world-title-charge-it-was-coming-together-then-came-crashing-down",
       "published": "2026-12-23T12:08:00+00:00",
@@ -93,18 +177,6 @@
       "link": "https://www.skysports.com/boxing/news/12183/13626915/dillian-whyte-says-he-would-demolish-johnny-fisher-in-a-quick-fight-after-returning-with-a-first-round-ko-win",
       "published": "2026-12-23T08:45:00+00:00",
       "source": "Sky Sports"
-    },
-    {
-      "title": "Highlights: The Body Snatcher is BACK! Dillian Whyte returns with vicious KO",
-      "link": "https://www.skysports.com/watch/video/13627002/highlights-the-bodysnatcher-is-back-dillian-whyte-returns-with-vicious-ko",
-      "published": "2026-12-23T08:34:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Jake Paul vs. Cedric Doumbe: How to watch in UK, ring-walk time, undercard",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEttNTV3VGszSVB2S2FMNEZmb3R5Rjg4RHZ1LWZQZGdremc3UF9LRHd3c2FzVHBndnk2NEJqZHZvVkp2M3ZIaEV2S2R1Njk1STlMTWZFVS0tMUhQbHBtY2NMbFVPOGZEaWZudUhPaEdwaFl3Y2U3bjZOb2haWG5wTnp6QVY?oc=5",
-      "published": "2026-12-23T07:37:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "A broken jaw and a thriving business - why is Paul still fighting?",
@@ -179,18 +251,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "'I might retire' - Jake Paul vows to call it a day IF Doumbe lands a clean punch",
-      "link": "https://www.skysports.com/watch/video/13626792/jake-paul-vs-cedric-doumbe-paul-vows-to-retire-if-opponent-lands-clean-punch",
-      "published": "2026-12-22T12:32:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Damar Thomas could be the future of the heavyweight division",
-      "link": "https://www.skysports.com/boxing/news/12183/13626732/damar-thomas-could-gbs-olympic-hope-be-the-future-of-the-heavyweight-boxing-division",
-      "published": "2026-12-22T10:24:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Edgar Berlanga set to face Connor Coyle, January 29",
       "link": "https://www.badlefthook.com/boxing-news/121449/edgar-berlanga-set-to-face-connor-coyle-january-29-boxing-news-2026",
       "published": "2026-12-21T17:41:02+00:00",
@@ -200,12 +260,6 @@
       "title": "Mayer explains Cameron feud: 'I was surprised at how angry she got'",
       "link": "https://www.skysports.com/boxing/news/12183/13626576/mikaela-mayer-explains-how-chantelle-cameron-feud-ignited-before-and-after-fight-i-was-surprised-at-how-angry-she-got",
       "published": "2026-12-21T17:30:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
-      "link": "https://www.skysports.com/boxing/news/12183/13626542/edgar-berlanga-will-fight-northern-irelands-unbeaten-connor-coyle-on-january-29-in-las-vegas-live-on-sky-sports",
-      "published": "2026-12-21T16:00:00+00:00",
       "source": "Sky Sports"
     },
     {
@@ -249,12 +303,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkJJU2hidEdGOXRpckNxUzJtVFVmSFdsVWRNc25BRkFIZDVyS3daaklEQ1dyX1pHQkZQdDRSR0Q2dDNqeVJOUE5rYXRNWGFYMTRlSDlGZnVOMVdjMDJ3X3VEWXVhaXo1dVYxRVYyUHFiMHlQdXU0ZnhqYnpwMzJWMFY3ZEN5MWlfcE91MWNmd0tHUm96b3c?oc=5",
       "published": "2026-12-20T14:23:00+00:00",
       "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Cacace overcomes spirited Ball to retain world title",
-      "link": "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T11:45:19+00:00",
-      "source": "BBC Sport"
     },
     {
       "title": "'Get me Foster' - Cacace targets unification bout",
@@ -329,51 +377,15 @@
       "source": "BBC Sport"
     },
     {
-      "title": "‘Meet me in the middle of the ring’: Liam Paro challenges Devin Haney in unification fight",
-      "link": "https://www.badlefthook.com/boxing-news/121288/liam-paro-challenges-devin-haney-to-throw-down-in-unification-fight-boxing-news-2026",
-      "published": "2026-12-18T15:57:32+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
-      "title": "Devin Haney is focused on Liam Paro but bigger fights could await in 2027",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmJzYlFaYWc0MHNTQU9xcEVMbXEwSUNyekFndmtmWDNnQmxFbFVMQ0FXU1U2R2EwcUk5WXdlV3NYVmNVSUhIei1MMTNsaHlRenpyekR5QzN4cGxIQWpWMW5MRVFQZW8zNE14TUMzalpxR3EyaF9nN1NVX2d6WkhWZmc5aXlIYl9UWEczc2pZNFZLZXM?oc=5",
-      "published": "2026-12-18T12:50:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Sports quiz of the week: festive football, darts drama and a special signing",
       "link": "https://www.theguardian.com/sport/2026/dec/18/sports-quiz-week-football-boxing-cricket-athletics-darts-rugby-golf",
       "published": "2026-12-18T08:00:04+00:00",
       "source": "The Guardian"
     },
     {
-      "title": "Lindolfo Delgado vs Arthur Biyarslanov vacant title fight rescheduled for January 30th",
-      "link": "https://www.badlefthook.com/boxing-news/121283/lindolfo-delgado-vs-arthur-biyarslanov-vacant-title-fight-rescheduled-for-january-30th",
-      "published": "2026-12-18T00:28:49+00:00",
-      "source": "Bad Left Hook"
-    },
-    {
       "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2xGbnl4TnJDYWZuUm9VNGtjMWVfc3AyRTA4M0dBR0tWS19tSV9MMzJtVW8yX25kNkw2anRBSUh6bTBZSmNpZWR0MG9lZ2dEQi1WV3B6UmV6Y3lMZGlZa2Y3a2QwU0xWMzJzZ09WS1c1TWUtT3hoN2FPRUZGdzVXNWNPeTBYMV9IdFNUN1h0d2k5dFZhT1M1X2g2S0UwNUNqdDJTbTI1d2wtUQ?oc=5",
       "published": "2026-12-17T13:50:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "I've always been called slow & now I know why - Joyce",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T06:20:18+00:00",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Floyd Mayweather Jr.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUhwb3p0TFdhYzZrQllHTWwzdnE2ZW5JdG5lbVBxZjFFczhQVmpHYXN2ZXpiamR0VEhCY0lrRnFoMjVDbW9hWWdhN1ZRYmlBWnVLcjlRbW9yR3dtOFhaUTdYX0RnQUdzd0FGZlRlVTRXUlNyUGF1LU1hOXJ1NVRWZGRSZXVEV0h1dkI2cVMzNWF4bTh5TEh5QTZ1NE92anRqaHlkRm9KX1JDdFk?oc=5",
-      "published": "2026-12-16T17:41:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Oshae Jones to defend IBF title, seek WBC belt vs. Femke Hermans on Feb. 5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGJYS2dUejdLTFZqMGs2bGFmNFAwQ0p5QUI5by1aOXh1RGxjRUkzNklCZThCZWJoRGxjQnhwUTlCQ1R2U3RHZG1NNFhfZU5leTNMTnB4ckt2c0FPdmlvajZoNFU1eGJDbGhiNy13MUNIMkQ3bFBjMU1rWVp0OFlhN013eDZ1emhudk9XVUo3REhWSW14V3ZkZXBUTUZ2dGJFNnc?oc=5",
-      "published": "2026-12-16T16:52:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -435,18 +447,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/m0035gzk?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T10:07:00+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
-      "link": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
-      "published": "2026-12-12T09:18:27+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Anthony Joshua revels in moment of rock’n’roll glory to depose karaoke king Fury | Alex Reid",
-      "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-tyson-fury-boxing-fight-rock-n-roll-glory-karaoke-king",
-      "published": "2026-12-12T05:12:30+00:00",
-      "source": "The Guardian"
     }
   ]
 }
