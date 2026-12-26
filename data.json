@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:45:12+00:00",
+  "last_updated": "2026-12-26T16:51:28+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -28,6 +28,36 @@
     }
   ],
   "items": [
+    {
+      "title": "The best Australian sporting moments – in pictures",
+      "link": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
+      "published": "2026-12-26T14:00:23+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "'Sorry Daddy!' - Jake Paul suffers ultimate boxing karma in KO loss",
+      "link": "https://www.skysports.com/watch/video/13627493/jake-paul-suffers-ultimate-boxing-karma-in-ko-loss-to-cedric-doumbe-sorry-daddy",
+      "published": "2026-12-26T13:03:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Doumbe: KSI face-off shows Paul really underestimated me",
+      "link": "https://www.skysports.com/boxing/news/12183/13627463/jake-pauls-face-off-with-ksi-shows-he-really-underestimated-me-says-cedric-doumbe-after-huge-knockout-victory",
+      "published": "2026-12-26T09:50:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "5 Live Boxing with Steve Bunce",
+      "link": "https://www.bbc.co.uk/sounds/play/m0035rmj?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T06:00:00+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+      "link": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+      "published": "2026-12-26T04:34:41+00:00",
+      "source": "The Guardian"
+    },
     {
       "title": "Boxing Mailbag: Giving gifts to fighters, covering up Santa’s infidelity, and more!",
       "link": "https://www.badlefthook.com/boxing-commentary-opinion/121472/boxing-mailbag-giving-gifts-to-fighters-covering-up-santas-infidelity-and-more",
@@ -233,18 +263,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
-      "link": "https://www.skysports.com/boxing/news/12183/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester",
-      "published": "2026-12-22T16:21:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Meet Stephanie Han – Dubois’ rival champion",
-      "link": "https://www.skysports.com/boxing/news/12183/13626801/stephanie-han-meet-the-police-officer-mother-and-world-champion-who-fights-unified-titlist-caroline-dubois-next",
-      "published": "2026-12-22T12:57:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdm9KWWc5NWtpNWpTb3F3Yi16OTdsTVdBV1VsN0xvNFlRQm1zVGk3REgtclRKR3V1a1BVQkxqdXpzdzFDaVdTSUZydmxIV0VDTnhIY1V1NjlqbDBmeFNKai1zN2JEYmNyY1RGUWhYTFJadFg0bk9FNFk4bHdxS05jTmhNVVVPVXhYMExhUEVaMndXQTV3MV9oaUpSd18?oc=5",
       "published": "2026-12-22T12:47:00+00:00",
@@ -383,9 +401,9 @@
       "source": "The Guardian"
     },
     {
-      "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2xGbnl4TnJDYWZuUm9VNGtjMWVfc3AyRTA4M0dBR0tWS19tSV9MMzJtVW8yX25kNkw2anRBSUh6bTBZSmNpZWR0MG9lZ2dEQi1WV3B6UmV6Y3lMZGlZa2Y3a2QwU0xWMzJzZ09WS1c1TWUtT3hoN2FPRUZGdzVXNWNPeTBYMV9IdFNUN1h0d2k5dFZhT1M1X2g2S0UwNUNqdDJTbTI1d2wtUQ?oc=5",
-      "published": "2026-12-17T13:50:00+00:00",
+      "title": "Tracking Mayweather's route from billionaire to bankruptcy target",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3FpbjI0SHR1c3lFNlh3RUs4cmRGdWcwMjJscXBjcHRWNTNkblFvdVZ0ZHNtd1pZQzV1VzR5TTE5eUVOTkZWVDZNZ1Q0TG5FYkViQmtOSkw4d1JMTGI5ZVlzUEFSSU1aZ3d6X0R3U251RWZ2enFGLUlrMDJJcTlYTlZwdjgzTmlmTDBOOFVrTHpoU094Rkh5bnlrVlp1ekwy?oc=5",
+      "published": "2026-12-18T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -429,24 +447,6 @@
       "link": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
       "published": "2026-12-13T09:00:03+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "‘My brothers’: Emotional Joshua honours late friends with victory over Fury",
-      "link": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-honours-late-friends-victory-over-tyson-fury-boxing",
-      "published": "2026-12-13T08:00:02+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "‘Inspiration from Mike Tyson’: Joshua reveals plot to take down ‘rangy’ Fury",
-      "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-fury-fight-mike-tyson-inspiration",
-      "published": "2026-12-12T13:44:38+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "5 Live Boxing with Steve Bunce",
-      "link": "https://www.bbc.co.uk/sounds/play/m0035gzk?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T10:07:00+00:00",
-      "source": "BBC Sport"
     }
   ]
 }
