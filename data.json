@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:51:28+00:00",
+  "last_updated": "2026-12-27T17:22:46+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,7 +29,13 @@
   ],
   "items": [
     {
-      "title": "The best Australian sporting moments – in pictures",
+      "title": "Usyk: 'I'm a Ukrainian guy. I must help my country, every time'",
+      "link": "https://www.skysports.com/boxing/news/12183/13627812/oleksandr-usyk-i-just-work-because-i-must-do-it-im-a-ukrainian-guy-i-must-help-my-country-every-time",
+      "published": "2026-12-27T12:10:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "The best Australian sporting moments in 2026 – in pictures",
       "link": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
       "published": "2026-12-26T14:00:23+00:00",
       "source": "The Guardian"
@@ -119,6 +125,12 @@
       "source": "ESPN (via Google News)"
     },
     {
+      "title": "Boxing schedule",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWTQwRklLUjJWWWg1X1pCOV85bDVmTUU1SWhaLTN0OFdHYk1Uc0dtd1NYU1dCZXdiNTlrU3BXellRbjh4OFVXVHQ4aDJNRlI1WWd6RFI5TXJGbjRmTzVoYVBnbEFBSkFlVzZxWTgta1E?oc=5",
+      "published": "2026-12-24T23:27:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
       "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
       "published": "2026-12-24T23:25:20+00:00",
@@ -194,12 +206,6 @@
       "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
       "link": "https://www.skysports.com/boxing/news/12183/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
       "published": "2026-12-23T15:16:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Yafai fighting back from nightmare year to start world title charge",
-      "link": "https://www.skysports.com/boxing/news/12183/13627065/galal-yafai-fighting-back-from-nightmare-year-to-start-world-title-charge-it-was-coming-together-then-came-crashing-down",
-      "published": "2026-12-23T12:08:00+00:00",
       "source": "Sky Sports"
     },
     {
@@ -369,12 +375,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pv7109?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T02:01:00+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "Anthony Cacace beats Nick Ball, calls out O'Shaquie Foster for junior lightweight undisputed",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9scHI4aGJmLVZwNTFic29lME45aTQ1eDJGRndzR3pPSEFHRGdWYm96amNuOTNBTHJLSnRTZlZqRDZqcmtVOWZnajlSdkdmTkpQN0prUGM5SXBNLUlDNG43Sm9oOU1vdGFoaGpoZ0hnbnkzOFcxdHNsR3dOR04tLUhtM2hjb3NhZXVmQWNidmQ5YVdtSFFkUWNYbw?oc=5",
-      "published": "2026-12-19T23:29:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
