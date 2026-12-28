@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T17:22:46+00:00",
+  "last_updated": "2026-12-28T21:29:46+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -28,6 +28,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Jake Paul ponders retirement",
+      "link": "https://www.skysports.com/boxing/news/12183/13628198/jake-paul-set-to-take-time-away-to-ponder-whether-he-will-return-to-the-boxing-ring-with-ksi-his-potential-next-opponent",
+      "published": "2026-12-28T20:30:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Paul considering retirement after defeat by Doumbe",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T16:05:27+00:00",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "'This year boxing saved Joshua. Again'",
+      "link": "https://www.skysports.com/boxing/news/12183/13628073/anthony-joshua-completed-one-of-the-most-remarkable-comebacks-seen-this-year-capped-by-victory-over-tyson-fury",
+      "published": "2026-12-28T13:29:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "The most eye-catching sports images of 2026",
+      "link": "https://www.skysports.com/football/story-telling/12183/13628055/the-most-eye-catching-sports-images-of-2026",
+      "published": "2026-12-28T13:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Boxing's best of 2026: O'Shaquie Foster, Daniel Dubois-Fabio Wardley and more",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQelBjWVU5Q1pCZFpxNFA5TDVUVF9fWlY1Ty1QZHhvaTN5OVg1R28xdi1EU3RZOWVmQkhBMEhPSE00OVpRNUxOZHhaOEJFWl94T1U2NDM0c0NqRFltTVViY0M2M0QzWHVwc2hWcGwtZU5qOXBWNkFBdTZLYW9lZktLMmxabXRSMHhLNkdKQzBwU3ZnWVEw?oc=5",
+      "published": "2026-12-28T12:28:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Great fights to watch in a week with no live shows: Boxing schedule and previews for the week of January 1, 2027",
+      "link": "https://www.badlefthook.com/boxing-schedule/121479/how-to-watch-classic-fights-recommendation-boxing-great-fights-streaming-tv-schedule-boxing-news-2027",
+      "published": "2026-12-27T23:00:25+00:00",
+      "source": "Bad Left Hook"
+    },
     {
       "title": "Usyk: 'I'm a Ukrainian guy. I must help my country, every time'",
       "link": "https://www.skysports.com/boxing/news/12183/13627812/oleksandr-usyk-i-just-work-because-i-must-do-it-im-a-ukrainian-guy-i-must-help-my-country-every-time",
@@ -83,12 +119,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "The stories that defined sport in 2026",
-      "link": "https://www.skysports.com/football/news/12183/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "published": "2026-12-25T08:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
       "title": "Britain's Cameron beats Mayer to retain world titles",
       "link": "https://www.skysports.com/boxing/news/12183/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
       "published": "2026-12-25T06:00:00+00:00",
@@ -122,12 +152,6 @@
       "title": "Ryan Garcia, Francis Ngannou react to Jake Paul's KO loss to Cedric Doumbe",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDRqVUtPMDIzX3lPNzBPdnloVjhZZFdHMF9tMXd4dFBmb0RQcHV2d1JONWxUS2dMVl9raEVWOVViM1daOGxBb1U0bnZDYUpBZ3A4OUhFNTZHbXRSaUdZQkhrQW9zTEpEZVh2R0lsQXFYYXRhNkk1RHRPNGpBYjE5aEREbS1CckZSem81ckM2a3dSTW1jek9kQ0MtNzFWX3hZTWc?oc=5",
       "published": "2026-12-24T23:30:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
-      "title": "Boxing schedule",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWTQwRklLUjJWWWg1X1pCOV85bDVmTUU1SWhaLTN0OFdHYk1Uc0dtd1NYU1dCZXdiNTlrU3BXellRbjh4OFVXVHQ4aDJNRlI1WWd6RFI5TXJGbjRmTzVoYVBnbEFBSkFlVzZxWTgta1E?oc=5",
-      "published": "2026-12-24T23:27:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -191,27 +215,9 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
-      "link": "https://www.skysports.com/boxing/news/12183/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
-      "published": "2026-12-23T18:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Doumbe charges Paul at chaotic weigh-in",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T17:53:47+00:00",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
       "link": "https://www.skysports.com/boxing/news/12183/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
       "published": "2026-12-23T15:16:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Whyte wants 'quick fight' with Fisher after KO win in comeback fight",
-      "link": "https://www.skysports.com/boxing/news/12183/13626915/dillian-whyte-says-he-would-demolish-johnny-fisher-in-a-quick-fight-after-returning-with-a-first-round-ko-win",
-      "published": "2026-12-23T08:45:00+00:00",
       "source": "Sky Sports"
     },
     {
@@ -311,12 +317,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
-      "published": "2026-12-20T23:35:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
       "link": "https://www.badlefthook.com/boxing-schedule/121437/how-to-watch-jake-paul-doumbe-mayer-cameron-nicholson-valle-streaming-tv-schedule-boxing-news-2026",
       "published": "2026-12-20T17:01:32+00:00",
@@ -333,6 +333,12 @@
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T10:38:31+00:00",
       "source": "BBC Sport"
+    },
+    {
+      "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
+      "published": "2026-12-20T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Haney targets Garcia unification bout after Paro win",
@@ -375,12 +381,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pv7109?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T02:01:00+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "Anthony Cacace vs Nick Ball: Live blog, round-by-round and results",
-      "link": "https://www.badlefthook.com/live-boxing-updates/121293/anthony-cacace-vs-nick-ball-live-blog-round-by-round-results-dazn-boxing-news-2026",
-      "published": "2026-12-19T23:25:07+00:00",
-      "source": "Bad Left Hook"
     },
     {
       "title": "Devin Haney and Liam Paro turn hostile over Vada dispute as welterweight clarity beckons",
