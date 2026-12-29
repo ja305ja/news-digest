@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:29:46+00:00",
+  "last_updated": "2026-12-29T18:49:47+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -29,10 +29,22 @@
   ],
   "items": [
     {
+      "title": "Tom Jenkins’s best sport photographs of 2026",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
+      "published": "2026-12-29T08:00:43+00:00",
+      "source": "The Guardian"
+    },
+    {
       "title": "Jake Paul ponders retirement",
       "link": "https://www.skysports.com/boxing/news/12183/13628198/jake-paul-set-to-take-time-away-to-ponder-whether-he-will-return-to-the-boxing-ring-with-ksi-his-potential-next-opponent",
       "published": "2026-12-28T20:30:00+00:00",
       "source": "Sky Sports"
+    },
+    {
+      "title": "Jake Paul assessing possible retirement, potential KSI fight",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4U2tRb3pJUVd5T3dQTWJMSFc0Ty1BR3pKa3gzNUFyR0xnRnNVMlVtMUxNN1FPS2ZqRXpvSE5sTTlWVUpuLXZENkw5R1BYWGVDeXd0bTR2bHNUbFQ5aThxZXpsa0Q0R1pScTJRaEc5SjBFVG5qUm84?oc=5",
+      "published": "2026-12-28T18:17:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Paul considering retirement after defeat by Doumbe",
@@ -173,6 +185,12 @@
       "source": "ESPN (via Google News)"
     },
     {
+      "title": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkJqa2lfTEZVejM5U2dxdGlncWNDUVQzMGNYUnVoWlBLWUJSQ0ZkaVNYczBPVXlBTEotcUk1dWZVMUpfZVp1MmZjSFpoNU5GSm1IeURuenlTZ3RXVU83enJaZ2E3S3BNcEdMbmd3bEhoWHFwRUp2cU5QdGV1ZWF3ZkpXTzM3STZ5dTh0ZVZrc05ETDlLOC1IZ1FPN1pDaWZzeHBr?oc=5",
+      "published": "2026-12-24T22:57:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T22:41:12+00:00",
@@ -293,12 +311,6 @@
       "source": "Sky Sports"
     },
     {
-      "title": "'I was lucky I didn't lose my leg' - the rollercoaster career of Chantelle Cameron",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0Vsa2U5ekdNa1VpWm5KejgxZ3o3QnJUTm1DR1JRRFVKLXM5Q1FkUU5PWUtBYk5Vb1JlbHRHRDVWTUV2VnVaSGFaOTNNcEFqc3FyaXJMZWJ2eFRDajVHbGQ3N0ZYYWY5SWc4aDRaUGFkcTJyOGFrVkRnb25MaERhMlAwMkRaVXFlc3BJMTliWQ?oc=5",
-      "published": "2026-12-21T13:21:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "After Fury-Joshua, British boxing heads into new era",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T12:11:43+00:00",
@@ -309,12 +321,6 @@
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cqn77lrm0evno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T10:21:54+00:00",
       "source": "BBC Sport"
-    },
-    {
-      "title": "Naoya Inoue to challenge Bruce \"Shu Shu\" Carrington in Tokyo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkdYUkJiZUZMRm5xTG1xSjd4MHZwTWlFRURjWlNQQ0h4cVBRY0F6NXVsRGdaQkk1TVE5czkybHVBRndxZmZyLUhkLVFwQldtLXNpcWxhNmtxdEFSTjBXQ0UyaFY3d1pITkhUd1p4eV9MQTlwWGE4Snl3dWN1b1lPSmFiRzdaNVljX2lHNjVzQktSZjlhYlRETy1tUDdMd3l3WlE?oc=5",
-      "published": "2026-12-21T02:50:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
@@ -335,6 +341,12 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Naoya Inoue to challenge Bruce \"Shu Shu\" Carrington in Tokyo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkdYUkJiZUZMRm5xTG1xSjd4MHZwTWlFRURjWlNQQ0h4cVBRY0F6NXVsRGdaQkk1TVE5czkybHVBRndxZmZyLUhkLVFwQldtLXNpcWxhNmtxdEFSTjBXQ0UyaFY3d1pITkhUd1p4eV9MQTlwWGE4Snl3dWN1b1lPSmFiRzdaNVljX2lHNjVzQktSZjlhYlRETy1tUDdMd3l3WlE?oc=5",
+      "published": "2026-12-20T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
       "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
       "published": "2026-12-20T08:00:00+00:00",
@@ -351,12 +363,6 @@
       "link": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
       "published": "2026-12-20T06:16:09+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5",
-      "published": "2026-12-20T06:13:00+00:00",
-      "source": "ESPN (via Google News)"
     },
     {
       "title": "‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia",
@@ -440,12 +446,6 @@
       "title": "Tyson Fury, the people’s champion, should listen to public opinion after Cardiff disappointment",
       "link": "https://www.theguardian.com/sport/2026/dec/13/tyson-fury-anthony-joshua-opinion-alex-reid-boxing",
       "published": "2026-12-13T15:00:08+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
-      "link": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
-      "published": "2026-12-13T09:00:03+00:00",
       "source": "The Guardian"
     }
   ]
