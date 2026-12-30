@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:49:47+00:00",
+  "last_updated": "2026-12-30T23:16:26+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -13,8 +13,9 @@
     },
     {
       "source": "ESPN (via Google News)",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 15,
+      "error": "HTTPError"
     },
     {
       "source": "Sky Sports",
@@ -28,6 +29,18 @@
     }
   ],
   "items": [
+    {
+      "title": "A huge year of women's sport awaits in 2027! The key storylines to follow",
+      "link": "https://www.skysports.com/football/story-telling/12183/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
+      "published": "2026-12-30T16:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "The best sports photos of 2026 and the stories behind them",
+      "link": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+      "published": "2026-12-30T08:00:15+00:00",
+      "source": "The Guardian"
+    },
     {
       "title": "Tom Jenkins’s best sport photographs of 2026",
       "link": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
@@ -211,12 +224,6 @@
     {
       "title": "Orie was meant to be the next AJ - then he walked away",
       "link": "https://www.skysports.com/boxing/news/12183/13627112/delicious-orie-was-meant-to-be-the-next-anthony-joshua-then-he-walked-away-it-was-gradual-then-sudden-the-fire-went-out",
-      "published": "2026-12-24T07:00:00+00:00",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
-      "link": "https://www.skysports.com/football/news/12183/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
       "published": "2026-12-24T07:00:00+00:00",
       "source": "Sky Sports"
     },
@@ -440,12 +447,6 @@
       "title": "Tim Tszyu cleared of serious brain injury but urged to retire after brutal defeat to Lara",
       "link": "https://www.theguardian.com/sport/2026/dec/14/boxing-tim-tszyu-cleared-of-serious-brain-injury-erislandy-lara-urged-to-retire-jermell-charlo",
       "published": "2026-12-13T23:13:59+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Tyson Fury, the people’s champion, should listen to public opinion after Cardiff disappointment",
-      "link": "https://www.theguardian.com/sport/2026/dec/13/tyson-fury-anthony-joshua-opinion-alex-reid-boxing",
-      "published": "2026-12-13T15:00:08+00:00",
       "source": "The Guardian"
     }
   ]
