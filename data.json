@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:16:26+00:00",
+  "last_updated": "2026-12-31T18:44:52+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -13,9 +13,8 @@
     },
     {
       "source": "ESPN (via Google News)",
-      "ok": false,
-      "count": 15,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 15
     },
     {
       "source": "Sky Sports",
@@ -29,6 +28,24 @@
     }
   ],
   "items": [
+    {
+      "title": "The best, worst and weirdest of American sports in 2026",
+      "link": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+      "published": "2026-12-31T09:00:45+00:00",
+      "source": "The Guardian"
+    },
+    {
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "link": "https://www.skysports.com/football/news/12183/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "published": "2026-12-31T07:00:00+00:00",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWEt4X2RmcjZrbTVtcTZaejZXNjRjYUlFTGVwOFA4TzlfUk5TcUlTNVQ2ejBwMVU1b3FtWnFSTXA4OVYtb0o5MUVsUVpMbHozR3FMV3MwbENoc1doQm43NDhxWUlpOV9QMnVwQmZ3MHBmdlRvOUZWcHlvRVFKYVQ5WDl1RlllQkFtd09FZHRZcU40NUZUQjNUamNOWWdvWXBIc1Vtd1phNE5zNms?oc=5",
+      "published": "2026-12-31T02:37:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
     {
       "title": "A huge year of women's sport awaits in 2027! The key storylines to follow",
       "link": "https://www.skysports.com/football/story-telling/12183/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
@@ -54,7 +71,7 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Jake Paul assessing possible retirement, potential KSI fight",
+      "title": "Jake Paul assessing potential retirement, KSI fight after Cédric Doumbé KO",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4U2tRb3pJUVd5T3dQTWJMSFc0Ty1BR3pKa3gzNUFyR0xnRnNVMlVtMUxNN1FPS2ZqRXpvSE5sTTlWVUpuLXZENkw5R1BYWGVDeXd0bTR2bHNUbFQ5aThxZXpsa0Q0R1pScTJRaEc5SjBFVG5qUm84?oc=5",
       "published": "2026-12-28T18:17:00+00:00",
       "source": "ESPN (via Google News)"
@@ -198,12 +215,6 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Fight results: Doumbe stops Paul, Cameron retains titles against Mayer",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkJqa2lfTEZVejM5U2dxdGlncWNDUVQzMGNYUnVoWlBLWUJSQ0ZkaVNYczBPVXlBTEotcUk1dWZVMUpfZVp1MmZjSFpoNU5GSm1IeURuenlTZ3RXVU83enJaZ2E3S3BNcEdMbmd3bEhoWHFwRUp2cU5QdGV1ZWF3ZkpXTzM3STZ5dTh0ZVZrc05ETDlLOC1IZ1FPN1pDaWZzeHBr?oc=5",
-      "published": "2026-12-24T22:57:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T22:41:12+00:00",
@@ -234,16 +245,16 @@
       "source": "Sky Sports"
     },
     {
-      "title": "Nevada bankruptcy judge denies motion by CSI Entertainment to lift stay on court cases",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanVkdDRUSVRfMEswRnMyZThkSXQ2bUxOZVpISHpNZDRiSlI5SVNnMW0wSU9JNXdHMVhYaWlyNG12bTZUZXVNRWJRUjhnQ0tfTmMxUEMtVURCUzF2eHBtRE14VC1NMVhfMXZCaUo0STMwOUlLTWlfRk9XUUJJU0o3MV83bE1vd3hFSG9fdVR4WjEwWFFNNWZXNVNOYUlLWXlNRy15OFlpY2RYbUZJT3A4R0RCRDk?oc=5",
-      "published": "2026-12-24T01:34:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
       "link": "https://www.skysports.com/boxing/news/12183/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
       "published": "2026-12-23T15:16:00+00:00",
       "source": "Sky Sports"
+    },
+    {
+      "title": "Nevada bankruptcy judge denies motion by CSI Entertainment to lift stay on court cases",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanVkdDRUSVRfMEswRnMyZThkSXQ2bUxOZVpISHpNZDRiSlI5SVNnMW0wSU9JNXdHMVhYaWlyNG12bTZUZXVNRWJRUjhnQ0tfTmMxUEMtVURCUzF2eHBtRE14VC1NMVhfMXZCaUo0STMwOUlLTWlfRk9XUUJJU0o3MV83bE1vd3hFSG9fdVR4WjEwWFFNNWZXNVNOYUlLWXlNRy15OFlpY2RYbUZJT3A4R0RCRDk?oc=5",
+      "published": "2026-12-23T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "A broken jaw and a thriving business - why is Paul still fighting?",
@@ -302,7 +313,7 @@
     {
       "title": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdm9KWWc5NWtpNWpTb3F3Yi16OTdsTVdBV1VsN0xvNFlRQm1zVGk3REgtclRKR3V1a1BVQkxqdXpzdzFDaVdTSUZydmxIV0VDTnhIY1V1NjlqbDBmeFNKai1zN2JEYmNyY1RGUWhYTFJadFg0bk9FNFk4bHdxS05jTmhNVVVPVXhYMExhUEVaMndXQTV3MV9oaUpSd18?oc=5",
-      "published": "2026-12-22T12:47:00+00:00",
+      "published": "2026-12-22T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
     {
@@ -312,10 +323,10 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "Mayer explains Cameron feud: 'I was surprised at how angry she got'",
-      "link": "https://www.skysports.com/boxing/news/12183/13626576/mikaela-mayer-explains-how-chantelle-cameron-feud-ignited-before-and-after-fight-i-was-surprised-at-how-angry-she-got",
-      "published": "2026-12-21T17:30:00+00:00",
-      "source": "Sky Sports"
+      "title": "'I was lucky I didn't lose my leg' - the rollercoaster career of Chantelle Cameron",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0Vsa2U5ekdNa1VpWm5KejgxZ3o3QnJUTm1DR1JRRFVKLXM5Q1FkUU5PWUtBYk5Vb1JlbHRHRDVWTUV2VnVaSGFaOTNNcEFqc3FyaXJMZWJ2eFRDajVHbGQ3N0ZYYWY5SWc4aDRaUGFkcTJyOGFrVkRnb25MaERhMlAwMkRaVXFlc3BJMTliWQ?oc=5",
+      "published": "2026-12-21T13:21:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "After Fury-Joshua, British boxing heads into new era",
@@ -336,12 +347,6 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkJJU2hidEdGOXRpckNxUzJtVFVmSFdsVWRNc25BRkFIZDVyS3daaklEQ1dyX1pHQkZQdDRSR0Q2dDNqeVJOUE5rYXRNWGFYMTRlSDlGZnVOMVdjMDJ3X3VEWXVhaXo1dVYxRVYyUHFiMHlQdXU0ZnhqYnpwMzJWMFY3ZEN5MWlfcE91MWNmd0tHUm96b3c?oc=5",
-      "published": "2026-12-20T14:23:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "'Get me Foster' - Cacace targets unification bout",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T10:38:31+00:00",
@@ -356,6 +361,12 @@
     {
       "title": "Jarrell Miller stops Tony Yoka with huge uppercut, on course for title shot",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHZzN3Q3bDhwc0d5RkJRWmxnVk1iQTlGcmZhdVdUd0tUS0hBV0gteTJMcHI0VFl4YlFmUWtFa1c2VDlOcTRJSGhDODRTdEplaWZFR3BXcTVSOEI5bklUZXlzWGtma09fTXdSZXdvalV3UDd5bmNUOHdVa3Fua1hhVXhGdDZUUQ?oc=5",
+      "published": "2026-12-20T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
+    },
+    {
+      "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkJJU2hidEdGOXRpckNxUzJtVFVmSFdsVWRNc25BRkFIZDVyS3daaklEQ1dyX1pHQkZQdDRSR0Q2dDNqeVJOUE5rYXRNWGFYMTRlSDlGZnVOMVdjMDJ3X3VEWXVhaXo1dVYxRVYyUHFiMHlQdXU0ZnhqYnpwMzJWMFY3ZEN5MWlfcE91MWNmd0tHUm96b3c?oc=5",
       "published": "2026-12-20T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
@@ -414,12 +425,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Tracking Mayweather's route from billionaire to bankruptcy target",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3FpbjI0SHR1c3lFNlh3RUs4cmRGdWcwMjJscXBjcHRWNTNkblFvdVZ0ZHNtd1pZQzV1VzR5TTE5eUVOTkZWVDZNZ1Q0TG5FYkViQmtOSkw4d1JMTGI5ZVlzUEFSSU1aZ3d6X0R3U251RWZ2enFGLUlrMDJJcTlYTlZwdjgzTmlmTDBOOFVrTHpoU094Rkh5bnlrVlp1ekwy?oc=5",
-      "published": "2026-12-18T08:00:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Imane Khelif wins first professional bout two years after Olympic gender eligibility row",
       "link": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
       "published": "2026-12-16T01:16:08+00:00",
@@ -441,12 +446,6 @@
       "title": "Joshua-Fury delivered a sham fight but boxers recognised limitations to put safety first | Donald McRae",
       "link": "https://www.theguardian.com/sport/2026/dec/14/anthony-joshua-tyson-fury-boxing-referee-howard-foster-cardiff",
       "published": "2026-12-14T07:00:29+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Tim Tszyu cleared of serious brain injury but urged to retire after brutal defeat to Lara",
-      "link": "https://www.theguardian.com/sport/2026/dec/14/boxing-tim-tszyu-cleared-of-serious-brain-injury-erislandy-lara-urged-to-retire-jermell-charlo",
-      "published": "2026-12-13T23:13:59+00:00",
       "source": "The Guardian"
     }
   ]
