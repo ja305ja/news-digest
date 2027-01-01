@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T18:44:52+00:00",
+  "last_updated": "2027-01-01T18:51:32+00:00",
   "feeds": [
     {
       "source": "BBC Sport",
@@ -28,6 +28,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Hrgovic's 'punch resistance' questioned ahead of world title clash with Sanchez",
+      "link": "https://www.skysports.com/boxing/news/12183/13629090/filip-hrgovics-brutal-fight-has-dented-his-punch-resistance-ahead-of-world-title-bout-says-frank-sanchezs-manager",
+      "published": "2027-01-01T14:32:00+00:00",
+      "source": "Sky Sports"
+    },
     {
       "title": "The best, worst and weirdest of American sports in 2026",
       "link": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
@@ -203,12 +209,6 @@
       "source": "The Guardian"
     },
     {
-      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0xock9URzIzQl9XVmJVVC01VG5pY0h2UWU0ZmctaHg0NXMzcWMxai1faHpHRjlETkJRMTRBa1FIR3dDYWN4eFE3LW05dG5odTdwMHBtTEI1VHEzdHdtRE1ZYVY5U0poZG9PWE1kY1NwY3BlSjdvamg4dmc2YTdBVFZnVF9FM3RnaWs0cUhJeEpReVg4LXFiaGw4TXB3OUsxNXlaYnNB?oc=5",
-      "published": "2026-12-24T23:03:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "Cameron outpoints Mayer in rematch, retains unified junior middleweight title",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkdFcDd0Yzg0VWJVZU40UlNTNlZlYmlacGFFaVNoUzhDYVc5Z2I1WVZwZy04aVR0VFU4dUU5WDFlakhLUlRJT3FYbjNuZUxlMk5Jb1gtbXhYZzZNRkM4ei1iYzdrWDAtY3FUNzRtckFrTnhaTTFZa0JFOTFkQnBJWllCVmdEOE5pTk9sSTkxTkM0LTJIanlKR0Uxd2pBZWRoeGtvdThueHQ?oc=5",
       "published": "2026-12-24T22:57:00+00:00",
@@ -231,6 +231,12 @@
       "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T08:40:13+00:00",
       "source": "BBC Sport"
+    },
+    {
+      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0xock9URzIzQl9XVmJVVC01VG5pY0h2UWU0ZmctaHg0NXMzcWMxai1faHpHRjlETkJRMTRBa1FIR3dDYWN4eFE3LW05dG5odTdwMHBtTEI1VHEzdHdtRE1ZYVY5U0poZG9PWE1kY1NwY3BlSjdvamg4dmc2YTdBVFZnVF9FM3RnaWs0cUhJeEpReVg4LXFiaGw4TXB3OUsxNXlaYnNB?oc=5",
+      "published": "2026-12-24T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Orie was meant to be the next AJ - then he walked away",
@@ -267,12 +273,6 @@
       "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/23/julian-clary-lena-dunham-bez-sandra-oh-and-more-the-best-guardian-portraits-of-2026-in-pictures",
       "published": "2026-12-23T07:00:26+00:00",
       "source": "The Guardian"
-    },
-    {
-      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
-      "link": "https://www.skysports.com/boxing/news/12183/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
-      "published": "2026-12-23T06:00:00+00:00",
-      "source": "Sky Sports"
     },
     {
       "title": "‘They never faced a fighter like me’: Teofimo Lopez talks upcoming unification with Ryan Garcia",
@@ -323,12 +323,6 @@
       "source": "Bad Left Hook"
     },
     {
-      "title": "'I was lucky I didn't lose my leg' - the rollercoaster career of Chantelle Cameron",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0Vsa2U5ekdNa1VpWm5KejgxZ3o3QnJUTm1DR1JRRFVKLXM5Q1FkUU5PWUtBYk5Vb1JlbHRHRDVWTUV2VnVaSGFaOTNNcEFqc3FyaXJMZWJ2eFRDajVHbGQ3N0ZYYWY5SWc4aDRaUGFkcTJyOGFrVkRnb25MaERhMlAwMkRaVXFlc3BJMTliWQ?oc=5",
-      "published": "2026-12-21T13:21:00+00:00",
-      "source": "ESPN (via Google News)"
-    },
-    {
       "title": "After Fury-Joshua, British boxing heads into new era",
       "link": "https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T12:11:43+00:00",
@@ -339,6 +333,12 @@
       "link": "https://www.bbc.co.uk/sport/boxing/articles/cqn77lrm0evno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T10:21:54+00:00",
       "source": "BBC Sport"
+    },
+    {
+      "title": "'I was lucky I didn't lose my leg' - the rollercoaster career of Chantelle Cameron",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0Vsa2U5ekdNa1VpWm5KejgxZ3o3QnJUTm1DR1JRRFVKLXM5Q1FkUU5PWUtBYk5Vb1JlbHRHRDVWTUV2VnVaSGFaOTNNcEFqc3FyaXJMZWJ2eFRDajVHbGQ3N0ZYYWY5SWc4aDRaUGFkcTJyOGFrVkRnb25MaERhMlAwMkRaVXFlc3BJMTliWQ?oc=5",
+      "published": "2026-12-21T08:00:00+00:00",
+      "source": "ESPN (via Google News)"
     },
     {
       "title": "Jake Paul, Cameron-Mayer 2, Skye Nicholson, Yoka Valle, and more: Boxing schedule and previews for December 24, 2026",
@@ -365,8 +365,8 @@
       "source": "ESPN (via Google News)"
     },
     {
-      "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkJJU2hidEdGOXRpckNxUzJtVFVmSFdsVWRNc25BRkFIZDVyS3daaklEQ1dyX1pHQkZQdDRSR0Q2dDNqeVJOUE5rYXRNWGFYMTRlSDlGZnVOMVdjMDJ3X3VEWXVhaXo1dVYxRVYyUHFiMHlQdXU0ZnhqYnpwMzJWMFY3ZEN5MWlfcE91MWNmd0tHUm96b3c?oc=5",
+      "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5",
       "published": "2026-12-20T08:00:00+00:00",
       "source": "ESPN (via Google News)"
     },
